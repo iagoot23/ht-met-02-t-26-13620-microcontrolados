@@ -562,7 +562,7 @@ html.shot *,html.shot *::before,html.shot *::after{animation-duration:0s!importa
     <dl class="credits anim">
       <dt>Unidade curricular</dt><dd>Circuitos Microcontrolados</dd>
       <dt>Instrutor</dt><dd>Iago Teixeira</dd>
-      <dt>Encontros</dt><dd>11 presenciais</dd>
+      <dt>Encontros</dt><dd>12 presenciais</dd>
       <dt>Horário</dt><dd>13:30 às 17:30</dd>
     </dl>
   </div>
@@ -628,9 +628,9 @@ html.shot *,html.shot *::before,html.shot *::after{animation-duration:0s!importa
   </div>
 </section>
 
-<section class="slide daycover" data-day="1" data-date="qui, 03/12" data-title="Microcontroladores, algoritmos e fluxogramas" data-kind="" data-theme="Dia 1 · Microcontroladores, algoritmos e fluxogramas">
+<section class="slide daycover" data-day="1" data-date="qua, 02/12" data-title="Microcontroladores, algoritmos e fluxogramas" data-kind="" data-theme="Dia 1 · Microcontroladores, algoritmos e fluxogramas">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 1</span><span class="dc-date">quinta-feira, 03/12</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 1</span><span class="dc-date">quarta-feira, 02/12</span></div>
     <h1 class="engrave" aria-label="Microcontroladores, algoritmos e fluxogramas">
       <span class="ln t1" style="--l:0"><span class="txt">Microcontroladores,</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">algoritmos e fluxogramas</span><span class="beam"></span></span>
@@ -644,7 +644,7 @@ html.shot *,html.shot *::before,html.shot *::after{animation-duration:0s!importa
     </ol>
   </div>
 </section>
-<!-- Dia 1 · 03/12 (calendário: dias 1 e 2 fundidos) -->
+<!-- Dia 1 · 02/12 (sala de aula, sem laboratório) -->
 <section class="slide" data-theme="Dia 1 · A unidade curricular">
   <div class="content">
     <h2 class="title sm anim">O que esta unidade curricular desenvolve</h2>
@@ -976,31 +976,6 @@ FC.d1tanque={w:860,h:740,label:'Fluxograma: encher o tanque até o nível máxim
   e:[['i','o1'],['o1','d1'],['d1','p1',[],'Sim'],['d1.r','p2',[],'Não'],['p1','o1.l',['v:560','h:50','v:150']],['p2','o2'],['o2','f']]};
 </script>
 
-<section class="slide" data-theme="Dia 1 · Programação">
-  <div class="content">
-    <h2 class="title sm anim">Programação: do código ao chip</h2>
-    <div class="fig anim" style="margin-bottom:24px">
-      <svg viewBox="0 0 1640 230" role="img" aria-label="Etapas da programação de um microcontrolador">
-        <g font-family="Libre Baskerville, Georgia, serif" text-anchor="middle" font-weight="700">
-          <rect x="10" y="40" width="270" height="130" rx="16" fill="#27348B"/><text x="145" y="98" fill="#fff" font-size="26">Código-fonte</text><text x="145" y="134" fill="#E6E9F5" font-size="19" font-weight="400">C/C++ no editor</text>
-          <rect x="350" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="485" y="98" fill="#1A2366" font-size="26">Compilador</text><text x="485" y="134" fill="#525B70" font-size="19" font-weight="400">verifica e traduz</text>
-          <rect x="690" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="825" y="98" fill="#1A2366" font-size="26">Arquivo .hex</text><text x="825" y="134" fill="#525B70" font-size="19" font-weight="400">linguagem de máquina</text>
-          <rect x="1030" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="1165" y="98" fill="#1A2366" font-size="26">Gravação</text><text x="1165" y="134" fill="#525B70" font-size="19" font-weight="400">USB + bootloader</text>
-          <rect x="1370" y="40" width="260" height="130" rx="16" fill="#E8490F"/><text x="1500" y="98" fill="#fff" font-size="26">Flash</text><text x="1500" y="134" fill="#fff" font-size="19" font-weight="400">executa ao ligar</text>
-          <g stroke="#8A92A6" stroke-width="6"><line x1="280" y1="105" x2="350" y2="105"/><line x1="620" y1="105" x2="690" y2="105"/><line x1="960" y1="105" x2="1030" y2="105"/><line x1="1300" y1="105" x2="1370" y2="105"/></g>
-          <circle r="10" fill="#E8490F"><animateMotion dur="4s" repeatCount="indefinite" path="M145 20 H1500"/></circle>
-        </g>
-      </svg>
-    </div>
-    <div class="cards" style="--c:4">
-      <div class="card anim"><h3>C/C++ (Arduino)</h3><p>A linguagem desta UC. Bibliotecas prontas facilitam o uso de sensores.</p></div>
-      <div class="card anim"><h3>Blocos</h3><p>Programação visual, no Tinkercad. Ótima para começar.</p></div>
-      <div class="card anim"><h3>Assembly</h3><p>Instruções da própria CPU: máximo controle, pouca produtividade.</p></div>
-      <div class="card anim"><h3>Firmware</h3><p>O programa gravado na Flash: inicia sozinho ao ligar, sem sistema operacional.</p></div>
-    </div>
-  </div>
-</section>
-
 <section class="slide" data-theme="Dia 1 · Exercícios">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
@@ -1028,7 +1003,7 @@ FC.d1tanque={w:860,h:740,label:'Fluxograma: encher o tanque até o nível máxim
   {q:'Qual é a forma correta de alterar as ligações de um circuito na bancada?',o:['Com a placa ligada, para ver o efeito','Com o circuito desligado','Com o ferro de solda ligado ao lado','Só depois de gravar o programa'],a:1,e:' Montar e alterar o circuito sempre desligado evita curtos, choques e danos à placa.'},
   {q:'Qual é o exemplo de EPC?',o:['Óculos de proteção','Pulseira antiestática','Exaustor de fumos de solda','Calçado fechado'],a:2,e:' O exaustor protege todos que estão no ambiente; os outros itens são EPI.'},
   {q:'No pseudocódigo, o trecho entre "enquanto nível < máximo faça" e "fimenquanto":',o:['Executa uma única vez','Repete enquanto a condição for verdadeira','Nunca executa','Executa só depois que o nível passa do máximo'],a:1,e:' É uma repetição: no fluxograma, a seta que volta para a leitura do nível.'}
-],opts:{end:'Próximo encontro: o primeiro programa no Tinkercad.'}};</script>
+],opts:{end:'Próximo encontro: o primeiro programa, no laboratório.'}};</script>
 
 <section class="slide closing" data-theme="Dia 1 · Encerramento">
   <div class="content">
@@ -1038,27 +1013,52 @@ FC.d1tanque={w:860,h:740,label:'Fluxograma: encher o tanque até o nível máxim
       <li class="anim"><b>Algoritmo</b> antes do código: o pseudocódigo descreve em texto e o fluxograma desenha os caminhos.</li>
     </ul>
     <h1 class="engrave" aria-label="Próximo: o primeiro programa"><span class="ln t1" style="--l:.6"><span class="txt">Próximo: o primeiro programa</span><span class="beam"></span></span></h1>
-    <p class="after anim">10/12 · Lab. de Informática: estrutura do programa Arduino, pisca-pisca no Tinkercad, tipos de dados e expressões.</p>
+    <p class="after anim">03/12 · Lab. de Informática: estrutura do programa Arduino, pinagem e datasheet, pisca-pisca no Tinkercad.</p>
   </div>
 </section>
 
-<section class="slide daycover" data-day="2" data-date="qui, 10/12" data-title="Primeiro programa, tipos e expressões" data-kind="" data-badge="Formulário I · 10 pts" data-theme="Dia 2 · Primeiro programa, tipos e expressões">
+<section class="slide daycover" data-day="2" data-date="qui, 03/12" data-title="O primeiro programa no Tinkercad" data-kind="" data-theme="Dia 2 · O primeiro programa no Tinkercad">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 2</span><span class="dc-date">quinta-feira, 10/12</span><span class="dc-tag">Formulário I</span></div>
-    <h1 class="engrave" aria-label="Primeiro programa, tipos e expressões">
-      <span class="ln t1" style="--l:0"><span class="txt">Primeiro programa,</span><span class="beam"></span></span>
-      <span class="ln t2" style="--l:.8"><span class="txt">tipos e expressões</span><span class="beam"></span></span>
+    <div class="dc-head anim"><span class="dc-num">Dia 2</span><span class="dc-date">quinta-feira, 03/12</span></div>
+    <h1 class="engrave" aria-label="O primeiro programa no Tinkercad">
+      <span class="ln t1" style="--l:0"><span class="txt">O primeiro programa</span><span class="beam"></span></span>
+      <span class="ln t2" style="--l:.8"><span class="txt">no Tinkercad</span><span class="beam"></span></span>
     </h1>
     <ol class="agenda anim">
-      <li><b>13:30 · Aula 1</b>Estrutura de um programa Arduino (setup e loop) e prática: pisca-pisca no Tinkercad</li>
-      <li><b>14:15 · Aula 2</b>Tipos de dados (int, long, float, bool, char, byte) e suas faixas</li>
-      <li><b>15:00 · Aula 3</b>Expressões aritméticas, relacionais, lógicas, binárias e modeladores (cast)</li>
-      <li><b>16:00 · Aula 4</b>Prática: contador binário com LEDs e leitura do esquema do circuito simulado</li>
-      <li><b>16:45 · Aula 5</b>Exercícios de expressões; orientação do Formulário I (dever no Classroom)</li>
+      <li><b>13:30 · Aula 1</b>Programação de microcontroladores: estrutura de um programa Arduino (setup e loop)</li>
+      <li><b>14:15 · Aula 2</b>Tinkercad Circuits: interface, componentes e simulação do funcionamento através de software</li>
+      <li><b>15:00 · Aula 3</b>Pinagem do Arduino Uno: catálogos, manual, datasheet e sites de fabricantes</li>
+      <li><b>16:00 · Aula 4</b>Prática: pisca-pisca com LED e resistor (saída digital)</li>
+      <li><b>16:45 · Aula 5</b>Prática: sinalizador alternado com dois LEDs, do fluxograma ao código</li>
     </ol>
   </div>
 </section>
-<!-- Dia 2 (plano real) -->
+<!-- Dia 2 · 03/12 (Lab. 103E): o primeiro programa no Tinkercad -->
+<section class="slide" data-theme="Dia 2 · Programação">
+  <div class="content">
+    <h2 class="title sm anim">Programação: do código ao chip</h2>
+    <div class="fig anim" style="margin-bottom:24px">
+      <svg viewBox="0 0 1640 230" role="img" aria-label="Etapas da programação de um microcontrolador">
+        <g font-family="Libre Baskerville, Georgia, serif" text-anchor="middle" font-weight="700">
+          <rect x="10" y="40" width="270" height="130" rx="16" fill="#27348B"/><text x="145" y="98" fill="#fff" font-size="26">Código-fonte</text><text x="145" y="134" fill="#E6E9F5" font-size="19" font-weight="400">C/C++ no editor</text>
+          <rect x="350" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="485" y="98" fill="#1A2366" font-size="26">Compilador</text><text x="485" y="134" fill="#525B70" font-size="19" font-weight="400">verifica e traduz</text>
+          <rect x="690" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="825" y="98" fill="#1A2366" font-size="26">Arquivo .hex</text><text x="825" y="134" fill="#525B70" font-size="19" font-weight="400">linguagem de máquina</text>
+          <rect x="1030" y="40" width="270" height="130" rx="16" fill="#fff" stroke="#27348B" stroke-width="5"/><text x="1165" y="98" fill="#1A2366" font-size="26">Gravação</text><text x="1165" y="134" fill="#525B70" font-size="19" font-weight="400">USB + bootloader</text>
+          <rect x="1370" y="40" width="260" height="130" rx="16" fill="#E8490F"/><text x="1500" y="98" fill="#fff" font-size="26">Flash</text><text x="1500" y="134" fill="#fff" font-size="19" font-weight="400">executa ao ligar</text>
+          <g stroke="#8A92A6" stroke-width="6"><line x1="280" y1="105" x2="350" y2="105"/><line x1="620" y1="105" x2="690" y2="105"/><line x1="960" y1="105" x2="1030" y2="105"/><line x1="1300" y1="105" x2="1370" y2="105"/></g>
+          <circle r="10" fill="#E8490F"><animateMotion dur="4s" repeatCount="indefinite" path="M145 20 H1500"/></circle>
+        </g>
+      </svg>
+    </div>
+    <div class="cards" style="--c:4">
+      <div class="card anim"><h3>C/C++ (Arduino)</h3><p>A linguagem desta UC. Bibliotecas prontas facilitam o uso de sensores.</p></div>
+      <div class="card anim"><h3>Blocos</h3><p>Programação visual, no Tinkercad. Ótima para começar.</p></div>
+      <div class="card anim"><h3>Assembly</h3><p>Instruções da própria CPU: máximo controle, pouca produtividade.</p></div>
+      <div class="card anim"><h3>Firmware</h3><p>O programa gravado na Flash: inicia sozinho ao ligar, sem sistema operacional.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="slide" data-theme="Dia 2 · Programação">
   <div class="content">
     <h2 class="title sm anim">A estrutura de um programa Arduino</h2>
@@ -1085,6 +1085,108 @@ void loop() {
     </div>
   </div>
 </section>
+
+<section class="slide" data-theme="Dia 2 · Do fluxograma ao código">
+  <div class="content">
+    <h2 class="title sm anim">Do pseudocódigo ao programa Arduino</h2>
+    <table class="tbl anim">
+      <thead><tr><th>Pseudocódigo (dia 1)</th><th>Arduino (C/C++)</th><th>O que acontece</th></tr></thead>
+      <tbody>
+        <tr><td><code>início</code> · configurar</td><td><code>void setup() { … }</code></td><td>Roda uma vez, ao ligar a placa</td></tr>
+        <tr><td><code>repita sempre</code></td><td><code>void loop() { … }</code></td><td>Repete enquanto houver energia</td></tr>
+        <tr><td>pino 13 é saída</td><td><code>pinMode(13, OUTPUT);</code></td><td>O pino passa a fornecer tensão</td></tr>
+        <tr><td><code>ligue</code> o LED</td><td><code>digitalWrite(13, HIGH);</code></td><td>5 V no pino</td></tr>
+        <tr><td><code>desligue</code> o LED</td><td><code>digitalWrite(13, LOW);</code></td><td>0 V no pino</td></tr>
+        <tr><td><code>espere</code> 1 s</td><td><code>delay(1000);</code></td><td>Pausa de 1000 ms</td></tr>
+      </tbody>
+    </table>
+    <p class="callout blue anim" style="font-size:27px">O fluxograma vem primeiro: cada caixa vira uma ou duas linhas de código. As decisões (<code>se … então</code>) viram <code>if</code> no dia 4.</p>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Pinagem">
+  <div class="content">
+    <h2 class="title sm anim">Pinagem do Arduino Uno</h2>
+    <div class="two" style="grid-template-columns:1.2fr .8fr;gap:36px">
+      <table class="tbl sm anim">
+        <thead><tr><th>Pinos</th><th>Função</th><th>Cuidado</th></tr></thead>
+        <tbody>
+          <tr><td>D0 e D1</td><td>Digitais e serial (RX/TX)</td><td>Ocupados pela USB: evitar</td></tr>
+          <tr><td>D2 a D13</td><td>Entradas e saídas digitais</td><td>D13 tem o LED <b>L</b> da placa</td></tr>
+          <tr><td>~3, ~5, ~6, ~9, ~10, ~11</td><td>Também PWM (dia 7)</td><td>O til (~) marca o PWM</td></tr>
+          <tr><td>A0 a A5</td><td>Entradas analógicas</td><td>Também servem como digitais</td></tr>
+          <tr><td>5V e 3.3V</td><td>Alimentam sensores</td><td>3.3V fornece até 50 mA</td></tr>
+          <tr><td>GND</td><td>Referência 0 V</td><td>Comum a todo o circuito</td></tr>
+          <tr><td>VIN / conector P4</td><td>Fonte externa</td><td>7 a 12 V recomendados</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="card anim" style="margin-bottom:20px"><h3>Onde conferir</h3><p>Na serigrafia da própria placa, no <b>diagrama de pinagem</b> e no <b>esquema elétrico</b> publicados pelo fabricante.</p></div>
+        <div class="card hot anim"><h3>Antes de ligar</h3><p>Um fio no pino errado pode pôr 5 V direto no GND. Conferir o número do pino na placa e no código.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Datasheet">
+  <div class="content">
+    <h2 class="title sm anim">Datasheet: os limites do ATmega328P</h2>
+    <div class="two">
+      <div>
+        <p class="anim" style="margin-top:0">O <b>datasheet</b> é o manual técnico do componente, publicado pelo fabricante. Duas tabelas importam na montagem:</p>
+        <ul class="list sm anim">
+          <li><b>Valores máximos absolutos:</b> acima deles o chip pode queimar. Não são condição de trabalho.</li>
+          <li><b>Condições de operação:</b> a faixa em que o fabricante garante o funcionamento.</li>
+        </ul>
+        <p class="note anim">Projetar sempre dentro das condições de operação, com folga.</p>
+      </div>
+      <table class="tbl sm anim">
+        <thead><tr><th>Grandeza</th><th>Trabalho</th><th>Máximo absoluto</th></tr></thead>
+        <tbody>
+          <tr><td>Alimentação (Uno)</td><td>5 V</td><td>6 V</td></tr>
+          <tr><td>Corrente por pino</td><td><b class="hl">20 mA</b></td><td>40 mA</td></tr>
+          <tr><td>Corrente total (VCC/GND)</td><td>bem abaixo de 200 mA</td><td>200 mA</td></tr>
+          <tr><td>Tensão num pino de entrada</td><td>0 a 5 V</td><td>−0,5 V a VCC + 0,5 V</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Resistor do LED">
+  <div class="content">
+    <h2 class="title sm anim">Saída digital: o resistor do LED</h2>
+    <div class="two">
+      <div>
+        <div class="formula anim">R = (V<sub>pino</sub> − V<sub>LED</sub>) ÷ I<small>V<sub>pino</sub> = 5 V · I ≤ 20 mA</small></div>
+        <ul class="list sm anim">
+          <li>O LED tem queda de tensão quase fixa: cerca de <b>2 V</b> (vermelho, amarelo) e <b>3 V</b> (azul, branco).</li>
+          <li>Sem resistor, a corrente só é limitada pelo pino: o LED e o pino se danificam.</li>
+          <li>O resultado é arredondado para o <b>valor comercial acima</b>.</li>
+        </ul>
+      </div>
+      <div class="box anim">
+        <h3>Exemplo: LED vermelho a 15 mA</h3>
+        <p>R = (5 − 2) ÷ 0,015 = <b>200 Ω</b></p>
+        <p>Valor comercial acima: <b>220 Ω</b></p>
+        <p style="margin:0">Corrente real: 3 ÷ 220 ≈ <b>13,6 mA</b>, dentro dos 20 mA do datasheet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Resistor do LED">
+  <div class="content">
+    <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
+    <h2 class="title sm anim">Calcule o resistor</h2>
+    <div class="quiz anim" data-q="m2r"></div>
+  </div>
+</section>
+<script>QZ.m2r={qs:[
+  {q:'LED azul (3 V) a 15 mA no pino de 5 V. Qual resistor comercial usar?',o:['100 Ω','150 Ω','470 Ω','1 kΩ'],a:1,e:' (5 − 3) ÷ 0,015 ≈ 133 Ω: o valor comercial acima é 150 Ω.'},
+  {q:'LED verde (2 V) com resistor de 330 Ω. Qual é a corrente?',o:['Cerca de 9 mA','Cerca de 15 mA','Cerca de 30 mA','Cerca de 66 mA'],a:0,e:' (5 − 2) ÷ 330 ≈ 0,009 A = 9 mA: o LED acende um pouco menos, com segurança.'},
+  {q:'Um LED vermelho ligado direto no pino, sem resistor:',o:['Funciona normalmente','Pode puxar mais de 40 mA e danificar o pino','Não acende nunca','Acende só com delay'],a:1,e:' Sem resistor, a corrente passa do máximo absoluto do datasheet.'}
+],opts:{end:'Na montagem: 220 Ω a 330 Ω para LEDs de 2 V.'}};</script>
 
 <section class="slide" data-theme="Dia 2 · Tinkercad" data-tool="tinkercad">
   <div class="content">
@@ -1139,7 +1241,121 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
   f:[['o','U.13','v:280','h:410','R.b'],['o','LD.a','R.a'],['k','LD.k','h:470','v:30','h:217','U.GND']]};
 </script>
 
-<section class="slide" data-theme="Dia 2 · Variáveis e constantes">
+
+<section class="slide" data-theme="Dia 2 · Sinalizador">
+  <div class="content">
+    <h2 class="title sm anim">Sinalizador alternado: montagem e fluxograma</h2>
+    <div class="two" style="grid-template-columns:1.1fr .9fr;gap:36px">
+      <div>
+        <div class="fig anim"><div class="w" data-w="wiring" data-d="d2sinal"></div></div>
+        <p class="note anim">Cada LED com seu resistor de 220 Ω. Os dois catodos no GND.</p>
+      </div>
+      <div class="fig anim"><div class="w" data-w="flow" data-f="d2sinal"></div></div>
+    </div>
+  </div>
+</section>
+<script>
+WR.d2sinal={w:820,h:760,label:'Arduino com LEDs nos pinos 13 e 12',
+  p:[['uno','U',40,320],['led','LA',470,80,{l:'pino 13'}],['led','LB',620,80,{l:'pino 12',c:'#2F9E44'}],
+     ['res','RA',460,160,{v:1,l:'220 Ω'}],['res','RB',610,160,{v:1,l:'220 Ω'}]],
+  f:[['o','U.13','v:282','h:460','RA.b'],['o','U.12','v:298','h:610','RB.b'],['o','LA.a','RA.a'],['o','LB.a','RB.a'],
+     ['k','LA.k','h:520','v:16','h:217','U.GND'],['k','LB.k','h:670','v:16','h:520']]};
+FC.d2sinal={w:640,h:820,label:'Fluxograma do sinalizador alternado',
+  n:[['i','term',340,46,'Início'],['p1','proc',340,150,'Pinos 12 e 13|como saída'],
+     ['p2','proc',340,280,'Acender 13|apagar 12'],['p3','proc',340,400,'Esperar 0,5 s'],
+     ['p4','proc',340,520,'Apagar 13|acender 12'],['p5','proc',340,640,'Esperar 0,5 s']],
+  e:[['i','p1'],['p1','p2'],['p2','p3'],['p3','p4'],['p4','p5'],['p5','p2.l',['v:740','h:90']]],
+  t:[[20,108,'setup()','start'],[20,250,'loop()','start']]};
+</script>
+
+<section class="slide" data-theme="Dia 2 · Sinalizador">
+  <div class="content">
+    <h2 class="title sm anim">Sinalizador alternado: código</h2>
+    <div class="two" style="grid-template-columns:1fr 1fr;gap:40px">
+      <script type="text/x-arduino" data-t="Sinalizador alternado" class="sm anim">
+// pinos 12 e 13 como saída
+void setup() {
+  pinMode(13, OUTPUT);
+  pinMode(12, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);   // acende 13
+  digitalWrite(12, LOW);    // apaga 12
+  delay(500);               // espera 0,5 s
+  digitalWrite(13, LOW);    // apaga 13
+  digitalWrite(12, HIGH);   // acende 12
+  delay(500);               // espera 0,5 s
+}
+</script>
+      <ol class="howto sm anim">
+        <li>Desenhe o fluxograma no caderno antes de abrir o código.</li>
+        <li>Acrescente o segundo LED e o segundo resistor ao circuito do pisca-pisca.</li>
+        <li><b>Código › Texto</b>: digite o programa (não copie e cole: digitar ensina a sintaxe).</li>
+        <li><b>Iniciar simulação</b> e confira a alternância.</li>
+        <li>Mude o tempo para 200 ms e depois para 2000 ms. O que muda?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Desafios">
+  <div class="content">
+    <h2 class="title anim">Desafios para terminar a aula</h2>
+    <div class="cards" style="--c:3">
+      <div class="card anim"><h3>1 · SOS</h3><p>O LED do pino 13 pisca SOS em código Morse: 3 curtos (0,2 s), 3 longos (0,6 s), 3 curtos e pausa de 2 s.</p></div>
+      <div class="card anim"><h3>2 · Semáforo</h3><p>Três LEDs (pinos 11, 12 e 13): verde 5 s, amarelo 2 s, vermelho 5 s, repetindo sempre.</p></div>
+      <div class="card anim"><h3>3 · Sequencial</h3><p>Quatro LEDs acendem um de cada vez, da esquerda para a direita, como um painel de sinalização.</p></div>
+    </div>
+    <p class="callout anim">Primeiro o <b>fluxograma</b>, depois o código. Salve o circuito com o nome <b>Dia2_Sinalizador_SeuNome</b>.</p>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 2 · Revisão">
+  <div class="content">
+    <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
+    <h2 class="title sm anim">Revisão do dia</h2>
+    <div class="quiz anim" data-q="m2p"></div>
+  </div>
+</section>
+<script>QZ.m2p={qs:[
+  {q:'No programa Arduino, a função loop():',o:['Roda uma vez ao ligar','Roda sem parar','Só roda quando há erro','Configura os pinos'],a:1,e:' setup() roda uma vez; loop() repete enquanto a placa estiver ligada.'},
+  {q:'Qual comando coloca 5 V no pino 13?',o:['pinMode(13, OUTPUT)','digitalWrite(13, HIGH)','digitalWrite(13, LOW)','delay(13)'],a:1,e:' pinMode só configura o pino; digitalWrite com HIGH coloca 5 V nele.'},
+  {q:'Quanto tempo dura delay(500)?',o:['500 s','5 s','0,5 s','0,05 s'],a:2,e:' delay recebe milissegundos: 500 ms = 0,5 s.'},
+  {q:'Quais pinos do Uno devem ser evitados porque a USB os usa?',o:['D0 e D1','D12 e D13','A0 e A1','5V e GND'],a:0,e:' D0 (RX) e D1 (TX) são a comunicação serial com o computador.'},
+  {q:'Qual é a corrente de trabalho por pino indicada no datasheet do ATmega328P?',o:['2 mA','20 mA','200 mA','2 A'],a:1,e:' 20 mA por pino; 40 mA é o máximo absoluto, que não deve ser usado.'}
+],opts:{end:'Próximo encontro: tipos de dados e expressões.'}};</script>
+
+<section class="slide closing" data-theme="Dia 2 · Encerramento">
+  <div class="content">
+    <ul class="sum">
+      <li class="anim"><b>setup()</b> roda uma vez e <b>loop()</b> para sempre; cada caixa do fluxograma vira uma ou duas linhas.</li>
+      <li class="anim"><b>Datasheet</b>: 20 mA por pino; o LED sempre com resistor (220 Ω para 2 V).</li>
+      <li class="anim"><b>Simular</b> antes de montar: no Tinkercad o erro não queima nada.</li>
+    </ul>
+    <h1 class="engrave" aria-label="Próximo: tipos de dados"><span class="ln t1" style="--l:.6"><span class="txt">Próximo: tipos de dados</span><span class="beam"></span></span></h1>
+    <p class="after anim">10/12 · Tipos de dados e expressões aritméticas, relacionais, lógicas e binárias no Tinkercad, com os notebooks em sala.</p>
+  </div>
+</section>
+
+<section class="slide daycover" data-day="3" data-date="qui, 10/12" data-title="Tipos de dados e expressões" data-kind="" data-badge="Formulário I · 10 pts" data-theme="Dia 3 · Tipos de dados e expressões">
+  <div class="content">
+    <div class="dc-head anim"><span class="dc-num">Dia 3</span><span class="dc-date">quinta-feira, 10/12</span><span class="dc-tag">Formulário I</span></div>
+    <h1 class="engrave" aria-label="Tipos de dados e expressões">
+      <span class="ln t1" style="--l:0"><span class="txt">Tipos de dados</span><span class="beam"></span></span>
+      <span class="ln t2" style="--l:.8"><span class="txt">e expressões</span><span class="beam"></span></span>
+    </h1>
+    <ol class="agenda anim">
+      <li><b>13:30 · Aula 1</b>Tipos de dados (int, long, float, bool, char, byte) e suas faixas</li>
+      <li><b>14:15 · Aula 2</b>Expressões aritméticas, relacionais, lógicas, binárias e modeladores (cast)</li>
+      <li><b>15:00 · Aula 3</b>Prática: operações bit a bit e contador binário com LEDs</li>
+      <li><b>16:00 · Aula 4</b>Diagramas elétricos e eletrônicos: leitura do esquema do circuito simulado</li>
+      <li><b>16:45 · Aula 5</b>Exercícios de expressões; orientação do Formulário I (dever no Classroom)</li>
+    </ol>
+  </div>
+</section>
+<!-- Dia 3 (plano real) -->
+<section class="slide" data-theme="Dia 3 · Variáveis e constantes">
   <div class="content">
     <h2 class="title sm anim">Variáveis e constantes</h2>
     <div class="two">
@@ -1171,7 +1387,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Tipos de dados">
+<section class="slide" data-theme="Dia 3 · Tipos de dados">
   <div class="content">
     <h2 class="title sm anim">Tipos de dados no Arduino Uno (ATmega328P)</h2>
     <table class="tbl sm anim">
@@ -1191,7 +1407,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     <p class="note anim">No Uno, <code>double</code> é igual a <code>float</code> (4 bytes). Em placas de 32 bits, como o ESP32, <code>int</code> ocupa 4 bytes.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Estouro e conversão">
+<section class="slide" data-theme="Dia 3 · Estouro e conversão">
   <div class="content">
     <h2 class="title sm anim">Escolher o tipo errado dá resultado errado</h2>
     <div class="two">
@@ -1224,7 +1440,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Expressões aritméticas">
+<section class="slide" data-theme="Dia 3 · Expressões aritméticas">
   <div class="content">
     <h2 class="title sm anim">Expressões aritméticas</h2>
     <div class="two wl">
@@ -1247,7 +1463,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Expressões relacionais">
+<section class="slide" data-theme="Dia 3 · Expressões relacionais">
   <div class="content">
     <h2 class="title sm anim">Expressões relacionais: comparar valores</h2>
     <div class="two">
@@ -1272,7 +1488,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Simulação 1">
+<section class="slide" data-theme="Dia 3 · Simulação 1">
   <div class="content">
     <h2 class="title sm anim">Simulação 1: laboratório de expressões</h2>
     <div class="two wr">
@@ -1314,7 +1530,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Expressões lógicas">
+<section class="slide" data-theme="Dia 3 · Expressões lógicas">
   <div class="content">
     <h2 class="title sm anim">Expressões lógicas: juntar condições</h2>
     <div class="two">
@@ -1338,7 +1554,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Expressões binárias">
+<section class="slide" data-theme="Dia 3 · Expressões binárias">
   <div class="content">
     <h2 class="title sm anim">Expressões binárias: operar bit a bit</h2>
     <div class="two wl">
@@ -1361,7 +1577,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Expressões binárias">
+<section class="slide" data-theme="Dia 3 · Expressões binárias">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Experimente: clique nos bits de A e B</h2>
@@ -1369,7 +1585,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     <p class="note anim">Máscaras: <code>&amp;</code> com 1 <b>mantém</b> o bit, com 0 <b>apaga</b>. <code>|</code> com 1 <b>liga</b> o bit. <code>^</code> com 1 <b>inverte</b>. É assim que se configuram os registradores do microcontrolador.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Saída digital e serial">
+<section class="slide" data-theme="Dia 3 · Saída digital e serial">
   <div class="content">
     <h2 class="title sm anim">Comandos de saída que serão usados hoje</h2>
     <table class="tbl anim">
@@ -1386,7 +1602,7 @@ WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino 
     <p class="callout blue anim" style="font-size:27px">Cada pino fornece no máximo <b>20 mA</b> com segurança (40 mA é o limite absoluto). Por isso o LED sempre leva um <b>resistor</b> em série: 220 Ω a 330 Ω.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Simulação 2">
+<section class="slide" data-theme="Dia 3 · Simulação 2">
   <div class="content">
     <h2 class="title sm anim">Simulação 2: contador binário · montagem</h2>
     <div class="two wl" style="grid-template-columns:1.15fr .85fr">
@@ -1417,7 +1633,7 @@ WR.d2cont={w:1000,h:760,label:'Arduino com quatro LEDs nos pinos 2 a 5',
      ['o','L3.a','R3.a'],['o','L2.a','R2.a'],['o','L1.a','R1.a'],['o','L0.a','R0.a'],
      ['k','L3.k','h:520','v:16','h:217','U.GND'],['k','L2.k','h:640','v:16'],['k','L1.k','h:760','v:16'],['k','L0.k','h:880','v:16','h:520']]};
 </script>
-<section class="slide" data-theme="Dia 2 · Simulação 2">
+<section class="slide" data-theme="Dia 3 · Simulação 2">
   <div class="content">
     <h2 class="title sm anim">Simulação 2: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.72fr 1.28fr;gap:40px">
@@ -1458,7 +1674,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   e:[['i','p1'],['p1','p2'],['p2','o1'],['o1','p3'],['p3','p4'],['p4','p2.l',['v:720','h:120']]],
   t:[[30,108,'setup()','start'],[30,250,'loop()','start']]};
 </script>
-<section class="slide" data-theme="Dia 2 · Diagramas">
+<section class="slide" data-theme="Dia 3 · Diagramas">
   <div class="content">
     <h2 class="title sm anim">Diagramas elétricos e eletrônicos: ler o esquema</h2>
     <div class="two" style="grid-template-columns:1.15fr .85fr">
@@ -1475,7 +1691,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 2 · Desafios">
+<section class="slide" data-theme="Dia 3 · Desafios">
   <div class="content">
     <h2 class="title anim">Desafios para terminar a aula</h2>
     <div class="cards" style="--c:3">
@@ -1483,10 +1699,10 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
       <div class="card anim"><h3>2 · Só os pares</h3><p>Some 2 em vez de 1. Que LED nunca acende? Por quê?</p></div>
       <div class="card hot anim"><h3>3 · Oito bits</h3><p>Use os pinos 2 a 9 e conte até 255 com uma variável <code>byte</code>. O que acontece depois do 255?</p></div>
     </div>
-    <p class="callout anim">Salve o circuito no Tinkercad com o nome <b>Dia2_Contador_SeuNome</b>: ele será base da atividade em sala de 17/12.</p>
+    <p class="callout anim">Salve o circuito no Tinkercad com o nome <b>Dia3_Contador_SeuNome</b>: ele será base da atividade em sala de 17/12.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 2 · Formulário I">
+<section class="slide" data-theme="Dia 3 · Formulário I">
   <div class="content">
     <h2 class="title sm anim">Formulário I · dever no Classroom</h2>
     <div class="two">
@@ -1501,7 +1717,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 2 · Revisão">
+<section class="slide" data-theme="Dia 3 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -1512,14 +1728,13 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   {q:'Qual tipo guarda o valor 40000 sem estourar no Arduino Uno?',o:['int', 'byte', 'long', 'char'],a:2,e:' O int vai até 32767; o long guarda valores muito maiores.'},
   {q:'Qual é o resultado de 7 / 2 com variáveis int?',o:['3,5', '3', '4', 'Erro'],a:1,e:' Divisão entre inteiros descarta a parte fracionária.'},
   {q:'A expressão (temp > 30 && porta == 1) é verdadeira quando:',o:['Só a temperatura passa de 30', 'As duas condições são verdadeiras', 'Qualquer uma é verdadeira', 'Nunca'],a:1,e:' O && exige as duas condições.'},
-  {q:'No programa Arduino, a função loop():',o:['Roda uma vez ao ligar','Roda sem parar','Só roda quando há erro','Configura os pinos'],a:1,e:' setup() roda uma vez; loop() repete enquanto a placa estiver ligada.'},
   {q:'No esquema elétrico, o símbolo ⏚ representa:',o:['5 V', 'GND', 'Um LED', 'Um resistor'],a:1,e:' É o terra (0 V), comum a todo o circuito.'}
 ],opts:{end:'Formulário I: dever no Classroom até 17/12, 23:59.'}};</script>
 
-<section class="slide closing" data-theme="Dia 2 · Encerramento">
+<section class="slide closing" data-theme="Dia 3 · Encerramento">
   <div class="content">
     <ul class="sum">
-      <li class="anim"><b>setup()</b> roda uma vez e <b>loop()</b> para sempre; o <b>tipo de dado</b> certo evita estouro.</li>
+      <li class="anim"><b>Tipo de dado</b> certo evita estouro e resultado errado.</li>
       <li class="anim"><b>Expressões</b> aritméticas calculam; relacionais e lógicas decidem; binárias mexem nos bits.</li>
       <li class="anim"><b>Esquema</b> diz como ligar; o diagrama de montagem diz onde.</li>
     </ul>
@@ -1528,9 +1743,9 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   </div>
 </section>
 
-<section class="slide daycover" data-day="3" data-date="qua, 16/12" data-title="Decisão, repetição e entrada de dados" data-kind="" data-theme="Dia 3 · Decisão, repetição e entrada de dados">
+<section class="slide daycover" data-day="4" data-date="qua, 16/12" data-title="Decisão, repetição e entrada de dados" data-kind="" data-theme="Dia 4 · Decisão, repetição e entrada de dados">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 3</span><span class="dc-date">quarta-feira, 16/12</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 4</span><span class="dc-date">quarta-feira, 16/12</span></div>
     <h1 class="engrave" aria-label="Decisão, repetição e entrada de dados">
       <span class="ln t1" style="--l:0"><span class="txt">Decisão, repetição</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">e entrada de dados</span><span class="beam"></span></span>
@@ -1544,8 +1759,8 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </ol>
   </div>
 </section>
-<!-- Dia 3 (plano real) -->
-<section class="slide" data-theme="Dia 3 · Decisão">
+<!-- Dia 4 (plano real) -->
+<section class="slide" data-theme="Dia 4 · Decisão">
   <div class="content">
     <h2 class="title sm anim">Estruturas de decisão: if, else if, else</h2>
     <div class="two">
@@ -1554,7 +1769,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
           <li><code>if (condição) { … }</code> executa o bloco só se a condição for verdadeira.</li>
           <li><code>else</code> é o caminho do “não”.</li>
           <li><code>else if</code> encadeia várias faixas: a primeira verdadeira vence, as outras são ignoradas.</li>
-          <li>A condição usa as expressões relacionais e lógicas do dia 2.</li>
+          <li>A condição usa as expressões relacionais e lógicas do dia 3.</li>
         </ul>
         <div class="box anim" style="margin-top:20px"><h3>Leia em voz alta</h3><p>“<b>Se</b> a temperatura for maior que 30, ligue o ventilador; <b>senão, se</b> for menor que 18, ligue o aquecedor; <b>senão</b>, desligue os dois.”</p></div>
       </div>
@@ -1575,7 +1790,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Decisão">
+<section class="slide" data-theme="Dia 4 · Decisão">
   <div class="content">
     <h2 class="title sm anim">Decisão por casos: switch</h2>
     <div class="two">
@@ -1605,7 +1820,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Repetição">
+<section class="slide" data-theme="Dia 4 · Repetição">
   <div class="content">
     <h2 class="title sm anim">Estruturas de repetição: for, while, do…while</h2>
     <div class="cards" style="--c:3;margin-bottom:24px">
@@ -1632,7 +1847,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     <p class="note anim">O próprio <code>loop()</code> já é uma repetição infinita. Um <code>while</code> ou <code>delay</code> longo <b>bloqueia</b> o programa: nada mais é lido enquanto ele roda.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Entrada digital">
+<section class="slide" data-theme="Dia 4 · Entrada digital">
   <div class="content">
     <h2 class="title sm anim">Entrada digital: botões e resistor de pull-up</h2>
     <div class="two wr">
@@ -1684,7 +1899,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Entrada digital">
+<section class="slide" data-theme="Dia 4 · Entrada digital">
   <div class="content">
     <h2 class="title sm anim">Detectar o toque, não o botão apertado</h2>
     <div class="two">
@@ -1719,7 +1934,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Monitor serial">
+<section class="slide" data-theme="Dia 4 · Monitor serial">
   <div class="content">
     <h2 class="title sm anim">Entrada de dados pelo monitor serial</h2>
     <table class="tbl anim" style="margin-bottom:24px">
@@ -1737,7 +1952,7 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 3 · Simulação 3">
+<section class="slide" data-theme="Dia 4 · Simulação 3">
   <div class="content">
     <h2 class="title sm anim">Simulação 3: comandos pelo monitor serial</h2>
     <div class="two wr" style="grid-template-columns:.62fr 1.38fr;gap:36px">
@@ -1792,7 +2007,7 @@ FC.d3menu={w:640,h:660,label:'Fluxograma do menu serial',
   e:[['i','p1'],['p1','d1'],['d1','o1',[],'Sim',[214,384,'start']],['d1.l','d1.t',['h:24','v:190','h:200'],'Não',[48,318]],
      ['o1','d2'],['d2.r','p2.l'],['p2.t','d1.r',['v:290']]]};
 </script>
-<section class="slide" data-theme="Dia 3 · Simulação 4">
+<section class="slide" data-theme="Dia 4 · Simulação 4">
   <div class="content">
     <h2 class="title sm anim">Simulação 4: semáforo de pedestre · montagem</h2>
     <div class="two wl" style="grid-template-columns:1.15fr .85fr">
@@ -1826,7 +2041,7 @@ WR.d3sem={w:1060,h:780,label:'Semáforo com botão',
      ['b','U.2','v:330','h:942','B.a'],
      ['k','CV.k','h:340','v:18','h:217','U.GND'],['k','CA.k','h:460','v:18'],['k','CG.k','h:580','v:18'],['k','PV.k','h:720','v:18'],['k','PG.k','h:840','v:18','h:1030','v:300','h:978','B.b']]};
 </script>
-<section class="slide" data-theme="Dia 3 · Simulação 4">
+<section class="slide" data-theme="Dia 4 · Simulação 4">
   <div class="content">
     <h2 class="title sm anim">Simulação 4: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.75fr 1.25fr;gap:36px">
@@ -1872,7 +2087,7 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
      ['p5','proc',370,740,'Pedestre vermelho|pisca 5 vezes']],
   e:[['i','p1'],['p1','p2'],['p2','d1'],['d1','p3',[],'Sim'],['d1.r','p2.r',['h:640','v:250'],'Não'],['p3','p4'],['p4','p5'],['p5','p2.l',['v:840','h:110','v:250']]]};
 </script>
-<section class="slide" data-theme="Dia 3 · Revisão">
+<section class="slide" data-theme="Dia 4 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão antes da atividade</h2>
@@ -1885,7 +2100,7 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
   {q:'No fluxograma, o losango representa:',o:['Um cálculo','Uma decisão (sim/não)','O início','A leitura de um sensor'],a:1,e:' O losango é a decisão e vira um if no código.'},
   {q:'Esqueceu o break em um case do switch. O que acontece?',o:['Erro de compilação','A execução continua no case seguinte','O Arduino reinicia','Nada muda'],a:1,e:' Sem break, o programa “cai” no próximo case.'}
 ],opts:{end:'Amanhã: revisão e atividade em sala (20 pontos).'}};</script>
-<section class="slide closing" data-theme="Dia 3 · Encerramento">
+<section class="slide closing" data-theme="Dia 4 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim"><b>if</b>, <b>switch</b>, <b>for</b> e <b>while</b> controlam o caminho do programa.</li>
@@ -1897,9 +2112,9 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
   </div>
 </section>
 
-<section class="slide daycover" data-day="4" data-date="qui, 17/12" data-title="Revisão e atividade em sala" data-kind="av" data-badge="Atividade em Sala · 20 pts" data-theme="Dia 4 · Revisão e atividade em sala">
+<section class="slide daycover" data-day="5" data-date="qui, 17/12" data-title="Revisão e atividade em sala" data-kind="av" data-badge="Atividade em Sala · 20 pts" data-theme="Dia 5 · Revisão e atividade em sala">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 4</span><span class="dc-date">quinta-feira, 17/12</span><span class="dc-tag">Atividade em Sala</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 5</span><span class="dc-date">quinta-feira, 17/12</span><span class="dc-tag">Atividade em Sala</span></div>
     <h1 class="engrave" aria-label="Revisão e atividade em sala">
       <span class="ln t1" style="--l:0"><span class="txt">Revisão e</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">atividade em sala</span><span class="beam"></span></span>
@@ -1913,8 +2128,8 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
     </ol>
   </div>
 </section>
-<!-- Dia 4 (plano real) -->
-<section class="slide" data-theme="Dia 4 · Revisão">
+<!-- Dia 5 (plano real) -->
+<section class="slide" data-theme="Dia 5 · Revisão">
   <div class="content">
     <h2 class="title sm anim">O que foi visto até aqui</h2>
     <div class="cards" style="--c:3">
@@ -1929,7 +2144,7 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Revisão">
+<section class="slide" data-theme="Dia 5 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Exercícios rápidos de expressões</h2>
@@ -1938,7 +2153,7 @@ FC.d3sem={w:740,h:900,label:'Fluxograma do semáforo',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Exercício guiado">
+<section class="slide" data-theme="Dia 5 · Exercício guiado">
   <div class="content">
     <h2 class="title sm anim">Exercício guiado 1: alarme de porta</h2>
     <div class="two" style="grid-template-columns:1fr 1fr">
@@ -1958,7 +2173,7 @@ FC.m4alarme={w:820,h:700,label:'Fluxograma do alarme de porta',
      ['p1','proc',360,440,'Ligar a sirene|e o LED',260],['p2','proc',680,440,'Desligar|a sirene',220]],
   e:[['i','o1'],['o1','d1'],['d1','p1',[],'Sim'],['d1.r','p2',[],'Não'],['p1','o1.l',['v:560','h:60','v:150']],['p2','o1.l',['v:560','h:60','v:150']]]};
 </script>
-<section class="slide" data-theme="Dia 4 · Exercício guiado">
+<section class="slide" data-theme="Dia 5 · Exercício guiado">
   <div class="content">
     <h2 class="title sm anim">Exercício guiado 1: programa</h2>
     <div class="two" style="grid-template-columns:1fr 1fr;gap:40px">
@@ -1992,7 +2207,7 @@ void loop() {
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Exercício guiado">
+<section class="slide" data-theme="Dia 5 · Exercício guiado">
   <div class="content">
     <h2 class="title sm anim">Exercício guiado 2: contador de peças</h2>
     <div class="two">
@@ -2006,7 +2221,7 @@ void loop() {
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Exercício guiado">
+<section class="slide" data-theme="Dia 5 · Exercício guiado">
   <div class="content">
     <h2 class="title sm anim">Exercício guiado 2: fluxograma</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr">
@@ -2026,7 +2241,7 @@ FC.m4pecas={w:860,h:820,label:'Fluxograma do contador de peças',
      ['p1','proc',380,440,'pecas = pecas + 1|mostrar no serial',300],['d2','dec',380,600,'pecas % 10|== 0?',260],['p2','proc',730,600,'Piscar o LED|3 vezes',220]],
   e:[['i','o1'],['o1','d1'],['d1','p1',[],'Sim'],['d1.r','o1.r',['h:700','v:150'],'Não'],['p1','d2'],['d2.r','p2',[],'Sim'],['d2','o1.l',['v:760','h:80','v:150'],'Não'],['p2','o1.l',['v:760','h:80','v:150']]]};
 </script>
-<section class="slide" data-theme="Dia 4 · Exercício guiado">
+<section class="slide" data-theme="Dia 5 · Exercício guiado">
   <div class="content">
     <h2 class="title sm anim">Exercício guiado 2: programa</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr;gap:40px">
@@ -2066,7 +2281,7 @@ void loop() {
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Revisão">
+<section class="slide" data-theme="Dia 5 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -2079,7 +2294,7 @@ void loop() {
   {q:'O que acontece se faltar o break em um case do switch?',o:['Erro de compilação','A execução continua no case seguinte','O Arduino reinicia','Nada muda'],a:1,e:' Sem break, o programa segue para o próximo case.'},
   {q:'Para contar peças com um botão, o programa deve detectar:',o:['O nível HIGH','A borda, a mudança de estado','O valor analógico','O tempo do delay'],a:1,e:' Contar a borda evita somar várias vezes enquanto o botão segue apertado.'}
 ],opts:{end:'Agora: atividade em sala (20 pontos).'}};</script>
-<section class="slide" data-theme="Dia 4 · Atividade em sala">
+<section class="slide" data-theme="Dia 5 · Atividade em sala">
   <div class="content">
     <h2 class="title anim">Atividade em sala · 20 pontos</h2>
     <div class="two">
@@ -2107,7 +2322,7 @@ void loop() {
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 4 · Atividade em sala">
+<section class="slide" data-theme="Dia 5 · Atividade em sala">
   <div class="content">
     <h2 class="title sm anim">Antes de chamar o instrutor</h2>
     <div class="cards" style="--c:2">
@@ -2119,7 +2334,7 @@ void loop() {
 
   </div>
 </section>
-<section class="slide closing" data-theme="Dia 4 · Encerramento">
+<section class="slide closing" data-theme="Dia 5 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim">Circuito, programa e fluxograma andam <b>juntos</b>: um confere o outro.</li>
@@ -2131,9 +2346,9 @@ void loop() {
   </div>
 </section>
 
-<section class="slide daycover" data-day="5" data-date="qua, 20/01" data-title="Retomada e interrupções" data-kind="" data-theme="Dia 5 · Retomada e interrupções">
+<section class="slide daycover" data-day="6" data-date="qua, 20/01" data-title="Retomada e interrupções" data-kind="" data-theme="Dia 6 · Retomada e interrupções">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 5</span><span class="dc-date">quarta-feira, 20/01</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 6</span><span class="dc-date">quarta-feira, 20/01</span></div>
     <h1 class="engrave" aria-label="Retomada e interrupções">
       <span class="ln t1" style="--l:0"><span class="txt">Retomada e</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">interrupções</span><span class="beam"></span></span>
@@ -2147,8 +2362,8 @@ void loop() {
     </ol>
   </div>
 </section>
-<!-- Dia 5 (plano real) -->
-<section class="slide" data-theme="Dia 5 · Retomada">
+<!-- Dia 6 (plano real) -->
+<section class="slide" data-theme="Dia 6 · Retomada">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Retomada: onde paramos</h2>
@@ -2162,7 +2377,7 @@ void loop() {
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 5 · Interrupções">
+<section class="slide" data-theme="Dia 6 · Interrupções">
   <div class="content">
     <h2 class="title sm anim">Polling × interrupção</h2>
     <div class="two" style="margin-bottom:26px;gap:40px">
@@ -2172,7 +2387,7 @@ void loop() {
     <div class="w anim" data-w="isr"></div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 5 · Interrupção externa">
+<section class="slide" data-theme="Dia 6 · Interrupção externa">
   <div class="content">
     <h2 class="title sm anim">Interrupção externa: attachInterrupt</h2>
     <div class="two">
@@ -2198,7 +2413,7 @@ void loop() {
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 5 · Simulação 5">
+<section class="slide" data-theme="Dia 6 · Simulação 5">
   <div class="content">
     <h2 class="title sm anim">Simulação 5: parada de emergência · montagem</h2>
     <div class="two wl" style="grid-template-columns:1.1fr .9fr">
@@ -2222,7 +2437,7 @@ WR.d4emerg={w:1000,h:740,label:'Botão de emergência no pino 2 e dois LEDs',
      ['b','U.2','v:310','h:822','B.a'],
      ['k','LE.k','h:570','v:20','h:217','U.GND'],['k','LP.k','h:710','v:20'],['k','B.b','v:280','h:930','v:20','h:700']]};
 </script>
-<section class="slide" data-theme="Dia 5 · Simulação 5">
+<section class="slide" data-theme="Dia 6 · Simulação 5">
   <div class="content">
     <h2 class="title sm anim">Simulação 5: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.85fr 1.15fr;gap:36px">
@@ -2267,7 +2482,7 @@ FC.d4emerg={w:840,h:760,label:'Fluxograma do loop e da ISR',
   e:[['i','p1'],['p1','d1'],['d1','p2',[],'Não'],['p2','p3'],['p3','d1.l',['v:590','h:60','v:270']],['d1.r','o1.r',['h:460','v:650'],'Sim'],
      ['j','q1'],['q1','q2'],['q2','q3']]};
 </script>
-<section class="slide" data-theme="Dia 5 · Interrupções internas">
+<section class="slide" data-theme="Dia 6 · Interrupções internas">
   <div class="content">
     <h2 class="title sm anim">Interrupções internas: os timers do ATmega328P</h2>
     <div class="two wl">
@@ -2289,12 +2504,12 @@ FC.d4emerg={w:840,h:760,label:'Fluxograma do loop e da ISR',
       <div>
         <div class="formula anim">f = 16 MHz ÷ (prescaler × (OCR1A + 1))<small>1 Hz → 16 000 000 ÷ (1024 × 15 625)</small></div>
         <div class="card anim" style="margin-bottom:18px"><h3>millis() é uma interrupção</h3><p>A cada estouro do Timer0, uma ISR interna soma o tempo. Por isso <code>millis()</code> conta mesmo durante o loop.</p></div>
-        <div class="callout anim" style="margin-top:0;font-size:26px">Configurar o Timer1 usa as <b>expressões binárias</b> do dia 2: <code>TCCR1B |= (1 &lt;&lt; CS12);</code></div>
+        <div class="callout anim" style="margin-top:0;font-size:26px">Configurar o Timer1 usa as <b>expressões binárias</b> do dia 3: <code>TCCR1B |= (1 &lt;&lt; CS12);</code></div>
       </div>
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 5 · Tempo sem bloqueio">
+<section class="slide" data-theme="Dia 6 · Tempo sem bloqueio">
   <div class="content">
     <h2 class="title sm anim">millis(): tempo sem travar o programa</h2>
     <div class="two">
@@ -2322,7 +2537,7 @@ FC.d4emerg={w:840,h:760,label:'Fluxograma do loop e da ISR',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 5 · Simulação 6">
+<section class="slide" data-theme="Dia 6 · Simulação 6">
   <div class="content">
     <h2 class="title sm anim">Simulação 6: dois tempos, nenhum delay</h2>
     <div class="two" style="grid-template-columns:.8fr 1.2fr;gap:36px">
@@ -2375,7 +2590,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
   e:[['d1','p1',[],'Sim'],['d1.l','d1.t',['h:50','v:24','h:250'],'Não'],['p1','d1.t',['v:380','h:50','v:24','h:250']],['t','q']],
   t:[[250,470,'loop()'],[590,470,'interrupção']]};
 </script>
-<section class="slide" data-theme="Dia 5 · Desafios">
+<section class="slide" data-theme="Dia 6 · Desafios">
   <div class="content">
     <h2 class="title anim">Desafios para terminar a aula</h2>
     <div class="cards" style="--c:3">
@@ -2383,12 +2598,12 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
       <div class="card anim"><h3>2 · Três tempos</h3><p>Três LEDs piscando a 200 ms, 500 ms e 1 s, sem nenhum delay().</p></div>
       <div class="card anim"><h3>3 · Emergência com rearme</h3><p>Depois da parada de emergência, o sistema só volta com um botão de rearme no pino 4.</p></div>
     </div>
-    <p class="callout anim">Salve como <b>Dia5_Interrupcoes_SeuNome</b>.</p>
+    <p class="callout anim">Salve como <b>Dia6_Interrupcoes_SeuNome</b>.</p>
 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 5 · Revisão">
+<section class="slide" data-theme="Dia 6 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -2402,7 +2617,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
   {q:'Uma variável alterada dentro da rotina de interrupção deve ser declarada como:',o:['const', 'volatile', 'static', 'float'],a:1,e:' volatile avisa ao compilador que o valor pode mudar a qualquer momento.'}
 ],opts:{end:'Próximo encontro: entradas e saídas analógicas.'}};</script>
 
-<section class="slide closing" data-theme="Dia 5 · Encerramento">
+<section class="slide closing" data-theme="Dia 6 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim"><b>Interrupção externa</b> (D2, D3) atende o evento na hora, mesmo com o programa ocupado.</li>
@@ -2414,9 +2629,9 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
   </div>
 </section>
 
-<section class="slide daycover" data-day="6" data-date="qui, 21/01" data-title="Entradas e saídas analógicas e sensores" data-kind="" data-theme="Dia 6 · Entradas e saídas analógicas e sensores">
+<section class="slide daycover" data-day="7" data-date="qui, 21/01" data-title="Entradas e saídas analógicas e sensores" data-kind="" data-theme="Dia 7 · Entradas e saídas analógicas e sensores">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 6</span><span class="dc-date">quinta-feira, 21/01</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 7</span><span class="dc-date">quinta-feira, 21/01</span></div>
     <h1 class="engrave" aria-label="Entradas e saídas analógicas e sensores">
       <span class="ln t1" style="--l:0"><span class="txt">Entradas e saídas</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">analógicas e sensores</span><span class="beam"></span></span>
@@ -2430,8 +2645,8 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
     </ol>
   </div>
 </section>
-<!-- Dia 6 (plano real) -->
-<section class="slide" data-theme="Dia 6 · Entrada analógica">
+<!-- Dia 7 (plano real) -->
+<section class="slide" data-theme="Dia 7 · Entrada analógica">
   <div class="content">
     <h2 class="title sm anim">Entrada analógica: o conversor A/D</h2>
     <div class="two wr">
@@ -2456,7 +2671,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 6 · Sensores analógicos">
+<section class="slide" data-theme="Dia 7 · Sensores analógicos">
   <div class="content">
     <h2 class="title sm anim">Sensores analógicos mais comuns no Tinkercad</h2>
     <div class="cards" style="--c:3;margin-bottom:22px">
@@ -2470,7 +2685,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 6 · Saída analógica">
+<section class="slide" data-theme="Dia 7 · Saída analógica">
   <div class="content">
     <h2 class="title sm anim">Saída “analógica”: PWM</h2>
     <div class="two wl">
@@ -2492,7 +2707,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 6 · Saída analógica">
+<section class="slide" data-theme="Dia 7 · Saída analógica">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Do potenciômetro ao PWM</h2>
@@ -2500,7 +2715,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
     <p class="note anim">No Tinkercad, o <b>osciloscópio</b> mostra esta forma de onda: ligue a ponta + no pino 9 e a − no GND e ajuste a escala para 2 ms por divisão.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 6 · Datasheet">
+<section class="slide" data-theme="Dia 7 · Datasheet">
   <div class="content">
     <h2 class="title sm anim">O datasheet do sensor: o que procurar</h2>
     <div class="two" style="grid-template-columns:1.2fr .8fr">
@@ -2516,7 +2731,7 @@ FC.d4timer={w:720,h:540,label:'Fluxograma da tarefa com millis',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 6 · Simulação 7">
+<section class="slide" data-theme="Dia 7 · Simulação 7">
   <div class="content">
     <h2 class="title sm anim">Simulação 7: ventilador por temperatura</h2>
     <div class="two wl" style="grid-template-columns:1.15fr .85fr">
@@ -2547,7 +2762,7 @@ WR.d4fan={w:1280,h:800,label:'TMP36 em A0 e motor no pino 9 por transistor',
      ['r','U.5V','v:780','h:1240','v:14','h:990','D.k'],['r','M.b','v:190',[1240,190]],
      ['k','Q.E','v:330','h:760','v:60','h:217','U.GND']]};
 </script>
-<section class="slide" data-theme="Dia 6 · Simulação 7">
+<section class="slide" data-theme="Dia 7 · Simulação 7">
   <div class="content">
     <h2 class="title sm anim">Simulação 7: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.8fr 1.2fr;gap:36px">
@@ -2592,7 +2807,7 @@ FC.d4fan={w:760,h:820,label:'Fluxograma do controle de temperatura',
   e:[['i','o1'],['o1','p1'],['p1','d1'],['d1.r','p2.l',[],'Sim'],['d1','d2',[],'Não'],['d2.r','p3.l',[],'Sim'],['d2','p4',[],'Não'],['p4','o2'],
      ['p2','o2.r',['v:420','h:730','v:760']],['p3','o2.r',['v:580','h:730']],['o2.l','o1.l',['h:60','v:130']]]};
 </script>
-<section class="slide" data-theme="Dia 6 · Simulação 8">
+<section class="slide" data-theme="Dia 7 · Simulação 8">
   <div class="content">
     <h2 class="title sm anim">Simulação 8: LED automático com LDR · diagrama</h2>
     <div class="two wl" style="grid-template-columns:1.2fr .8fr">
@@ -2620,7 +2835,7 @@ WR.d7ldr={w:1000,h:820,label:'Divisor LDR e 10 kΩ em A0 e LED no pino 8',
      ['r','U.5V','v:780','h:790','L.a'],['c','L.b','v:640','h:900','R2.a'],['c','U.A0','v:720','h:860','v:640',[860,640]],
      ['k','R2.b','v:790','h:980','v:40',[510,40]]]};
 </script>
-<section class="slide" data-theme="Dia 6 · Simulação 8">
+<section class="slide" data-theme="Dia 7 · Simulação 8">
   <div class="content">
     <h2 class="title sm anim">Simulação 8: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.85fr 1.15fr;gap:36px">
@@ -2665,7 +2880,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
   e:[['i','p1'],['p1','o1'],['o1','d1'],['d1.r','p2.l',[],'Sim'],['d1','d2',[],'Não'],['d2.r','p3.l',[],'Sim'],['d2','o2',[],'Não'],
      ['p2.r','o2.r',['h:870','v:700']],['p3','o2.r',['v:700']],['o2','o1.l',['v:780','h:60','v:250']]]};
 </script>
-<section class="slide" data-theme="Dia 6 · Simulação 8">
+<section class="slide" data-theme="Dia 7 · Simulação 8">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Simulação 8: histerese na prática</h2>
@@ -2673,7 +2888,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     <p class="note anim">Sem histerese, perto do limiar o LED pisca sem parar: o ruído da leitura cruza o valor várias vezes por segundo. <b>Desafio:</b> use um potenciômetro em A1 para o usuário ajustar o <code>LIMIAR</code>.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 6 · Revisão">
+<section class="slide" data-theme="Dia 7 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -2687,7 +2902,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
   {q:'Para que serve a histerese no LED automático?',o:['Acender mais rápido', 'Evitar que o LED pisque perto do limiar', 'Aumentar o brilho', 'Economizar memória'],a:1,e:' Dois limiares diferentes criam uma faixa em que o estado não muda.'}
 ],opts:{end:'Próximo encontro: protocolos de comunicação e Internet das Coisas.'}};</script>
 
-<section class="slide closing" data-theme="Dia 6 · Encerramento">
+<section class="slide closing" data-theme="Dia 7 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim"><b>analogRead</b>: 0 a 1023 (10 bits); <b>analogWrite</b>: PWM de 0 a 255.</li>
@@ -2699,9 +2914,9 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
   </div>
 </section>
 
-<section class="slide daycover" data-day="7" data-date="qua, 27/01" data-title="Protocolos de comunicação e Internet das Coisas" data-kind="" data-badge="Formulário II · 10 pts" data-theme="Dia 7 · Protocolos de comunicação e Internet das Coisas">
+<section class="slide daycover" data-day="8" data-date="qua, 27/01" data-title="Protocolos de comunicação e Internet das Coisas" data-kind="" data-badge="Formulário II · 10 pts" data-theme="Dia 8 · Protocolos de comunicação e Internet das Coisas">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 7</span><span class="dc-date">quarta-feira, 27/01</span><span class="dc-tag">Formulário II</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 8</span><span class="dc-date">quarta-feira, 27/01</span><span class="dc-tag">Formulário II</span></div>
     <h1 class="engrave" aria-label="Protocolos de comunicação e Internet das Coisas">
       <span class="ln t1" style="--l:0"><span class="txt">Protocolos de comunicação</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">e Internet das Coisas</span><span class="beam"></span></span>
@@ -2715,8 +2930,8 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     </ol>
   </div>
 </section>
-<!-- Dia 7 (plano real) -->
-<section class="slide" data-theme="Dia 7 · Comunicação">
+<!-- Dia 8 (plano real) -->
+<section class="slide" data-theme="Dia 8 · Comunicação">
   <div class="content">
     <h2 class="title sm anim">Como dois dispositivos trocam dados</h2>
     <div class="two" style="margin-bottom:26px">
@@ -2742,7 +2957,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     <p class="callout blue anim" style="font-size:27px;margin-top:0"><b>Protocolo</b> é o conjunto de regras da conversa: níveis de tensão, velocidade, formato do quadro, endereços e confirmação.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · UART">
+<section class="slide" data-theme="Dia 8 · UART">
   <div class="content">
     <h2 class="title sm anim">UART: a serial do monitor serial</h2>
     <div class="fig anim" style="margin-bottom:22px">
@@ -2765,7 +2980,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · I2C e SPI">
+<section class="slide" data-theme="Dia 8 · I2C e SPI">
   <div class="content">
     <h2 class="title sm anim">I2C e SPI: barramentos para vários dispositivos</h2>
     <div class="two">
@@ -2792,7 +3007,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · Protocolos">
+<section class="slide" data-theme="Dia 8 · Protocolos">
   <div class="content">
     <h2 class="title sm anim">Comparação e protocolos da indústria</h2>
     <table class="tbl sm anim" style="margin-bottom:22px">
@@ -2813,7 +3028,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · Sensor ultrassônico">
+<section class="slide" data-theme="Dia 8 · Sensor ultrassônico">
   <div class="content">
     <h2 class="title sm anim">Sensor ultrassônico HC-SR04</h2>
     <div class="two wr">
@@ -2843,7 +3058,7 @@ FC.d7ldr={w:900,h:820,label:'Fluxograma do LED automático',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · Simulação 9">
+<section class="slide" data-theme="Dia 8 · Simulação 9">
   <div class="content">
     <h2 class="title sm anim">Simulação 9: medidor de distância · montagem</h2>
     <div class="two wl" style="grid-template-columns:1.25fr .75fr">
@@ -2874,7 +3089,7 @@ WR.d5lcd={w:1320,h:900,label:'HC-SR04 em D10 e D9 e LCD 16×2 paralelo em D7 a D
      ['b','U.5','v:336','h:1095','L.D4'],['b','U.4','v:354','h:1125','L.D5'],['b','U.3','v:372','h:1155','L.D6'],['b','U.2','v:390','h:1185','L.D7']],
   t:[[145,300,'5V','sm','middle'],[265,300,'GND','sm','middle']]};
 </script>
-<section class="slide" data-theme="Dia 7 · Simulação 9">
+<section class="slide" data-theme="Dia 8 · Simulação 9">
   <div class="content">
     <h2 class="title sm anim">Simulação 9: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.75fr 1.25fr;gap:36px">
@@ -2917,7 +3132,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
      ['o2','io',320,690,'Mostrar d no LCD|e no serial']],
   e:[['i','p1'],['p1','o0'],['o0','p2'],['p2','o1'],['o1','p3'],['p3','o2'],['o2','p2.l',['v:780','h:60','v:350']]]};
 </script>
-<section class="slide" data-theme="Dia 7 · Proteus" data-tool="proteus">
+<section class="slide" data-theme="Dia 8 · Proteus" data-tool="proteus">
   <div class="content">
     <h2 class="title sm anim">Simulação por software: Tinkercad e Proteus</h2>
     <div class="two">
@@ -2946,7 +3161,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 7 · Proteus">
+<section class="slide" data-theme="Dia 8 · Proteus">
   <div class="content">
     <h2 class="title sm anim">Prática: o medidor de distância no Proteus</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr">
@@ -2965,7 +3180,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 7 · Internet das Coisas">
+<section class="slide" data-theme="Dia 8 · Internet das Coisas">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Internet das Coisas (IoT): definição e aplicação</h2>
@@ -2985,7 +3200,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 7 · Internet das Coisas">
+<section class="slide" data-theme="Dia 8 · Internet das Coisas">
   <div class="content">
     <h2 class="title sm anim">Protocolos de comunicação da IoT</h2>
     <table class="tbl sm anim" style="margin-bottom:22px"><thead><tr><th>Protocolo</th><th>Como funciona</th><th>Uso típico</th></tr></thead><tbody><tr><td><b>Wi-Fi</b> e <b>Ethernet</b></td><td>Rede local até o roteador</td><td>Ligar o dispositivo à rede da fábrica</td></tr><tr><td><b>HTTP</b></td><td>Pedido e resposta, como no navegador</td><td>Enviar uma leitura a um servidor web</td></tr><tr><td><b>MQTT</b></td><td>Publicar e assinar tópicos num <i>broker</i></td><td>Muitos sensores enviando dados leves e frequentes</td></tr><tr><td><b>Bluetooth LE</b></td><td>Curto alcance, baixo consumo</td><td>Configurar o sensor pelo celular</td></tr><tr><td><b>LoRa</b></td><td>Longo alcance, poucos dados</td><td>Sensores espalhados pelo campo</td></tr></tbody></table>
@@ -2994,7 +3209,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 7 · Indústria avançada">
+<section class="slide" data-theme="Dia 8 · Indústria avançada">
   <div class="content">
     <h2 class="title sm anim">Tecnologias habilitadoras na instalação</h2>
     <div class="cards" style="--c:4">
@@ -3008,7 +3223,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 7 · Formulário II">
+<section class="slide" data-theme="Dia 8 · Formulário II">
   <div class="content">
     <h2 class="title sm anim">Formulário II · dever no Classroom</h2>
     <div class="two">
@@ -3023,7 +3238,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 7 · Revisão">
+<section class="slide" data-theme="Dia 8 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -3037,7 +3252,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   {q:'Um sensor de vibração que avisa antes de o motor quebrar é um exemplo de:',o:['Manutenção corretiva', 'Manutenção preditiva com IoT', 'Programação em blocos', 'Protocolo SPI'],a:1,e:' Os dados do sensor permitem agir antes da falha.'}
 ],opts:{end:'Próximo encontro: avaliação teórica (20 pontos).'}};</script>
 
-<section class="slide closing" data-theme="Dia 7 · Encerramento">
+<section class="slide closing" data-theme="Dia 8 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim"><b>UART</b> liga dois dispositivos; <b>I2C</b> e <b>SPI</b> são barramentos para vários.</li>
@@ -3049,9 +3264,9 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
   </div>
 </section>
 
-<section class="slide daycover" data-day="8" data-date="qui, 28/01" data-title="Ordem de serviço e planejamento da montagem" data-kind="av" data-badge="Avaliação Teórica · 20 pts" data-theme="Dia 8 · Ordem de serviço e planejamento da montagem">
+<section class="slide daycover" data-day="9" data-date="qui, 28/01" data-title="Ordem de serviço e planejamento da montagem" data-kind="av" data-badge="Avaliação Teórica · 20 pts" data-theme="Dia 9 · Ordem de serviço e planejamento da montagem">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 8</span><span class="dc-date">quinta-feira, 28/01</span><span class="dc-tag">Avaliação Teórica</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 9</span><span class="dc-date">quinta-feira, 28/01</span><span class="dc-tag">Avaliação Teórica</span></div>
     <h1 class="engrave" aria-label="Ordem de serviço e planejamento da montagem">
       <span class="ln t1" style="--l:0"><span class="txt">Ordem de serviço e</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">planejamento da montagem</span><span class="beam"></span></span>
@@ -3065,8 +3280,8 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
     </ol>
   </div>
 </section>
-<!-- Dia 8 (plano real) -->
-<section class="slide" data-theme="Dia 8 · Avaliação teórica">
+<!-- Dia 9 (plano real) -->
+<section class="slide" data-theme="Dia 9 · Avaliação teórica">
   <div class="content">
     <h2 class="title anim">Avaliação teórica · 20 pontos</h2>
     <div class="two">
@@ -3092,7 +3307,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Ordem de serviço">
+<section class="slide" data-theme="Dia 9 · Ordem de serviço">
   <div class="content">
     <h2 class="title sm anim">Ordem de serviço: o que ela contém</h2>
     <div class="two" style="grid-template-columns:1.2fr .8fr">
@@ -3107,7 +3322,7 @@ FC.d5lcd={w:640,h:820,label:'Fluxograma do medidor de distância',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Planejamento">
+<section class="slide" data-theme="Dia 9 · Planejamento">
   <div class="content">
     <h2 class="title sm anim">O caminho de uma ordem de serviço</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr">
@@ -3127,7 +3342,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
      ['p2','proc',400,450,'Bloquear energia|e montar por blocos',300],['d2','dec',400,610,'Testes|aprovados?',260],['p3','term',400,760,'Registrar e liberar'],['p4','proc',760,300,'Solicitar|material',220],['p5','proc',760,610,'Diagnosticar|e corrigir',220]],
   e:[['i','p1'],['p1','d1'],['d1','p2',[],'Sim'],['d1.r','p4',[],'Não'],['p4','p1.r',['v:150']],['p2','d2'],['d2','p3',[],'Sim'],['d2.r','p5',[],'Não'],['p5','p2.r',['v:450']]]};
 </script>
-<section class="slide" data-theme="Dia 8 · Normas">
+<section class="slide" data-theme="Dia 9 · Normas">
   <div class="content">
     <h2 class="title sm anim">Procedimentos técnicos e normas</h2>
     <div class="cards" style="--c:2">
@@ -3140,7 +3355,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Segurança">
+<section class="slide" data-theme="Dia 9 · Segurança">
   <div class="content">
     <h2 class="title sm anim">Bloqueio e etiquetagem antes de instalar</h2>
     <div class="scan anim" style="margin-bottom:28px"><div>1 · Avisar<br><span style="font-weight:400;font-size:24px">operador e supervisor</span></div><i>→</i><div>2 · Desligar<br><span style="font-weight:400;font-size:24px">a máquina</span></div><i>→</i><div>3 · Bloquear<br><span style="font-weight:400;font-size:24px">cadeado no disjuntor</span></div><i>→</i><div>4 · Etiquetar<br><span style="font-weight:400;font-size:24px">nome e motivo</span></div><i>→</i><div>5 · Testar<br><span style="font-weight:400;font-size:24px">ausência de tensão</span></div></div>
@@ -3148,7 +3363,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Planejamento">
+<section class="slide" data-theme="Dia 9 · Planejamento">
   <div class="content">
     <h2 class="title sm anim">Montagem de sistemas microcontrolados: sequência das etapas</h2>
     <div class="scan anim" style="margin-bottom:28px"><div>1 · Ler<br><span style="font-weight:400;font-size:24px">OS, esquema e datasheets</span></div><i>→</i><div>2 · Separar<br><span style="font-weight:400;font-size:24px">materiais e ferramentas</span></div><i>→</i><div>3 · Montar<br><span style="font-weight:400;font-size:24px">desligado, por blocos</span></div><i>→</i><div>4 · Conferir<br><span style="font-weight:400;font-size:24px">continuidade e polaridade</span></div><i>→</i><div>5 · Gravar e testar<br><span style="font-weight:400;font-size:24px">por partes</span></div><i>→</i><div>6 · Registrar<br><span style="font-weight:400;font-size:24px">na OS</span></div></div>
@@ -3156,7 +3371,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Planejamento">
+<section class="slide" data-theme="Dia 9 · Planejamento">
   <div class="content">
     <h2 class="title sm anim">Gerenciamento do tempo: o cronograma do serviço</h2>
     <div class="two">
@@ -3170,14 +3385,14 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Segurança">
+<section class="slide" data-theme="Dia 9 · Segurança">
   <div class="content">
     <h2 class="title sm anim">Riscos da OS do alarme de nível</h2>
     <table class="tbl sm anim" style="margin-bottom:22px"><thead><tr><th>Etapa</th><th>Risco</th><th>Controle</th></tr></thead><tbody><tr><td>Instalação junto ao tanque</td><td>Queda, produto químico</td><td>Área isolada, EPI indicado na OS</td></tr><tr><td>Ligação da sirene 24 V</td><td>Curto-circuito</td><td>Circuito bloqueado e conferido</td></tr><tr><td>Teste com a máquina</td><td>Partida inesperada</td><td>Bloqueio e etiquetagem até o teste</td></tr><tr><td>Uso de ferramentas</td><td>Cortes</td><td>Ferramenta certa e em bom estado</td></tr></tbody></table>
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Exercício">
+<section class="slide" data-theme="Dia 9 · Exercício">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Exercício: planeje a OS do alarme de nível</h2>
@@ -3192,7 +3407,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 8 · Revisão">
+<section class="slide" data-theme="Dia 9 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -3205,7 +3420,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
   {q:'Faltou material no início do serviço. O correto é:',o:['Improvisar com o que houver', 'Solicitar o material antes de começar', 'Pular a etapa', 'Liberar a máquina'],a:1,e:' Improviso compromete a segurança e a qualidade.'},
   {q:'Quem pode retirar o cadeado de bloqueio?',o:['Qualquer técnico', 'Quem o colocou', 'O operador da máquina', 'O supervisor sem avisar'],a:1,e:' O bloqueio protege quem está trabalhando no equipamento.'}
 ],opts:{end:'Próximo encontro: bancada.'}};</script>
-<section class="slide closing" data-theme="Dia 8 · Encerramento">
+<section class="slide closing" data-theme="Dia 9 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim">A <b>ordem de serviço</b> autoriza, descreve e registra o trabalho.</li>
@@ -3217,9 +3432,9 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
   </div>
 </section>
 
-<section class="slide daycover" data-day="9" data-date="qua, 03/02" data-title="Bancada: montagem, gravação e testes" data-kind="pr" data-theme="Dia 9 · Bancada: montagem, gravação e testes">
+<section class="slide daycover" data-day="10" data-date="qua, 03/02" data-title="Bancada: montagem, gravação e testes" data-kind="pr" data-theme="Dia 10 · Bancada: montagem, gravação e testes">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 9</span><span class="dc-date">quarta-feira, 03/02</span><span class="dc-tag pr">Prática</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 10</span><span class="dc-date">quarta-feira, 03/02</span><span class="dc-tag pr">Prática</span></div>
     <h1 class="engrave" aria-label="Bancada: montagem, gravação e testes">
       <span class="ln t1" style="--l:0"><span class="txt">Bancada: montagem,</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">gravação e testes</span><span class="beam"></span></span>
@@ -3233,8 +3448,8 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
     </ol>
   </div>
 </section>
-<!-- Dia 9 (plano real) -->
-<section class="slide" data-theme="Dia 9 · Materiais">
+<!-- Dia 10 (plano real) -->
+<section class="slide" data-theme="Dia 10 · Materiais">
   <div class="content">
     <h2 class="title sm anim">Materiais por bancada</h2>
     <div class="two">
@@ -3252,7 +3467,7 @@ FC.m8os={w:900,h:820,label:'Fluxo de execução de uma ordem de serviço',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Protoboard">
+<section class="slide" data-theme="Dia 10 · Protoboard">
   <div class="content">
     <h2 class="title sm anim">Montagem em protoboard: boas práticas</h2>
     <div class="two" style="grid-template-columns:1fr 1fr">
@@ -3273,7 +3488,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
      ['b','U.2','v:290','h:742','B.a'],['b','R2.b',[620,290]],['r','B.b','v:250','h:830','v:760','h:349','U.5V']]};
 </script>
 
-<section class="slide" data-theme="Dia 9 · Arduino IDE 2" data-tool="arduino-ide">
+<section class="slide" data-theme="Dia 10 · Arduino IDE 2" data-tool="arduino-ide">
   <div class="content">
     <h2 class="title sm anim">Arduino IDE 2: gravar o programa na placa</h2>
     <div class="two">
@@ -3291,7 +3506,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Arduino IDE 2">
+<section class="slide" data-theme="Dia 10 · Arduino IDE 2">
   <div class="content">
     <h2 class="title sm anim">Erros comuns na gravação</h2>
     <table class="tbl sm anim" style="margin-bottom:22px"><thead><tr><th>Mensagem ou sintoma</th><th>Causa provável</th><th>O que fazer</th></tr></thead><tbody><tr><td>Porta não aparece</td><td>Cabo só de carga ou driver ausente</td><td>Trocar o cabo; testar outra porta USB</td></tr><tr><td><code>avrdude: ser_open</code></td><td>Porta errada ou ocupada pelo monitor</td><td>Escolher a porta certa; fechar outro monitor</td></tr><tr><td>Falha ao gravar com algo em D0/D1</td><td>Os pinos 0 e 1 são a serial do USB</td><td>Desligar os fios de D0 e D1 para gravar</td></tr><tr><td><code>'x' was not declared</code></td><td>Nome escrito diferente ou falta biblioteca</td><td>Conferir maiúsculas e instalar a biblioteca</td></tr><tr><td>Monitor com símbolos estranhos</td><td>Velocidade diferente</td><td>Igualar ao valor do <code>Serial.begin</code></td></tr></tbody></table>
@@ -3299,12 +3514,12 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Prática">
+<section class="slide" data-theme="Dia 10 · Prática">
   <div class="content">
     <h2 class="title sm anim">Prática A: botão e LED na bancada</h2>
     <div class="two">
 <div>
-    <ol class="howto sm anim"><li>Monte o circuito do slide de protoboard, com o Arduino desligado.</li><li>Confira cada ligação com o diagrama.</li><li>Grave o programa do <b>alarme de porta</b> (dia 4), trocando a sirene pelo LED.</li><li>Teste: botão solto, botão apertado.</li><li>Chame o instrutor para validar.</li></ol>
+    <ol class="howto sm anim"><li>Monte o circuito do slide de protoboard, com o Arduino desligado.</li><li>Confira cada ligação com o diagrama.</li><li>Grave o programa do <b>alarme de porta</b> (dia 5), trocando a sirene pelo LED.</li><li>Teste: botão solto, botão apertado.</li><li>Chame o instrutor para validar.</li></ol>
 </div>
 <div>
     <div class="cards" style="--c:1">
@@ -3316,7 +3531,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Multímetro">
+<section class="slide" data-theme="Dia 10 · Multímetro">
   <div class="content">
     <h2 class="title sm anim">Testes de funcionamento com o multímetro</h2>
     <div class="cards" style="--c:3">
@@ -3329,7 +3544,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Multímetro">
+<section class="slide" data-theme="Dia 10 · Multímetro">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Roteiro de teste da Prática A</h2>
@@ -3339,12 +3554,12 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Prática">
+<section class="slide" data-theme="Dia 10 · Prática">
   <div class="content">
     <h2 class="title sm anim">Prática B: medidor de distância com LCD</h2>
     <div class="two">
 <div>
-    <ol class="howto sm anim"><li>Monte o HC-SR04 e o LCD 16×2 como na Simulação 9 (dia 7), com o Arduino desligado.</li><li>Confira os fios do LCD um por um: RS, E e D4 a D7.</li><li>Grave o mesmo programa (a biblioteca <b>LiquidCrystal</b> já vem com a IDE).</li><li>Se o LCD acender sem texto, gire o <b>potenciômetro do contraste</b> (V0).</li><li>Compare a distância mostrada com uma régua em 10, 20 e 30 cm.</li><li>Anote a diferença: é o erro do sensor.</li></ol>
+    <ol class="howto sm anim"><li>Monte o HC-SR04 e o LCD 16×2 como na Simulação 9 (dia 8), com o Arduino desligado.</li><li>Confira os fios do LCD um por um: RS, E e D4 a D7.</li><li>Grave o mesmo programa (a biblioteca <b>LiquidCrystal</b> já vem com a IDE).</li><li>Se o LCD acender sem texto, gire o <b>potenciômetro do contraste</b> (V0).</li><li>Compare a distância mostrada com uma régua em 10, 20 e 30 cm.</li><li>Anote a diferença: é o erro do sensor.</li></ol>
 </div>
 <div>
     <div class="cards" style="--c:1">
@@ -3356,7 +3571,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 9 · Diagnóstico">
+<section class="slide" data-theme="Dia 10 · Diagnóstico">
   <div class="content">
     <h2 class="title sm anim">Não funcionou? Diagnóstico com método</h2>
     <table class="tbl anim">
@@ -3372,7 +3587,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
     </table>
   </div>
 </section>
-<section class="slide" data-theme="Dia 9 · Revisão">
+<section class="slide" data-theme="Dia 10 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -3386,7 +3601,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   {q:'O LCD acende, mas não mostra texto. O primeiro ajuste é:',o:['Trocar o Arduino', 'O potenciômetro do contraste (V0)', 'A velocidade do monitor', 'O resistor do LED'],a:1,e:' Contraste errado deixa o texto invisível.'}
 ],opts:{end:'Próximo encontro: relé, cargas e melhoria contínua.'}};</script>
 
-<section class="slide closing" data-theme="Dia 9 · Encerramento">
+<section class="slide closing" data-theme="Dia 10 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim">Montar <b>desligado</b>, por blocos, e conferir com o diagrama antes de energizar.</li>
@@ -3398,9 +3613,9 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
   </div>
 </section>
 
-<section class="slide daycover" data-day="10" data-date="qui, 04/02" data-title="Acionamento de cargas e melhoria contínua" data-kind="pr" data-theme="Dia 10 · Acionamento de cargas e melhoria contínua">
+<section class="slide daycover" data-day="11" data-date="qui, 04/02" data-title="Acionamento de cargas e melhoria contínua" data-kind="pr" data-theme="Dia 11 · Acionamento de cargas e melhoria contínua">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 10</span><span class="dc-date">quinta-feira, 04/02</span><span class="dc-tag pr">Prática</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 11</span><span class="dc-date">quinta-feira, 04/02</span><span class="dc-tag pr">Prática</span></div>
     <h1 class="engrave" aria-label="Acionamento de cargas e melhoria contínua">
       <span class="ln t1" style="--l:0"><span class="txt">Acionamento de cargas</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">e melhoria contínua</span><span class="beam"></span></span>
@@ -3414,8 +3629,8 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
     </ol>
   </div>
 </section>
-<!-- Dia 10 (plano real) -->
-<section class="slide" data-theme="Dia 10 · Segurança">
+<!-- Dia 11 (plano real) -->
+<section class="slide" data-theme="Dia 11 · Segurança">
   <div class="content">
     <h2 class="title sm anim">Segurança: o lado de 127 V</h2>
     <div class="two">
@@ -3435,7 +3650,7 @@ WR.m9botao={w:860,h:800,label:'Botão no pino 2 com resistor de 10 kΩ e LED no 
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 10 · Módulo relé">
+<section class="slide" data-theme="Dia 11 · Módulo relé">
   <div class="content">
     <h2 class="title sm anim">O módulo relé de 1 canal</h2>
     <div class="two" style="grid-template-columns:1fr 1fr">
@@ -3458,7 +3673,7 @@ WR.d6mod={w:900,h:360,label:'Módulo relé com as ligações de comando e de pot
   f:[['r',[120,130],'REL.VCC'],['k',[120,166],'REL.GND'],['o',[120,202],'REL.IN'],['p',[630,130],'REL.NA'],['p',[630,166],'REL.COM'],['w',[630,202],'REL.NF']],
   t:[[110,136,'5V','lbl','end'],[110,172,'GND','lbl','end'],[110,208,'pino 7','lbl','end'],[640,136,'NA → lâmpada','lbl','start'],[640,172,'COM ← fase','lbl','start'],[640,208,'NF (livre)','lbl','start'],[180,320,'comando: 5 V','lbl'],[580,320,'potência: 127 V~','lbl']]};
 </script>
-<section class="slide" data-theme="Dia 10 · Montagem 1">
+<section class="slide" data-theme="Dia 11 · Montagem 1">
   <div class="content">
     <h2 class="title sm anim">Montagem 1: liga e desliga · diagrama</h2>
     <div class="two wl" style="grid-template-columns:1.2fr .8fr">
@@ -3491,7 +3706,7 @@ WR.d6m1={w:1100,h:870,label:'Botões em D2 e D3, módulo relé em D7 e lâmpada 
      ['o','U.3','v:350','h:802','BD.a'],['b','U.2','v:365','h:942','BL.a'],
      ['k','BD.b','v:320',[1040,320]],['k','BL.b',[978,320]],['k',[1040,320],'v:850','h:406','U.GNDb']]};
 </script>
-<section class="slide" data-theme="Dia 10 · Montagem 1">
+<section class="slide" data-theme="Dia 11 · Montagem 1">
   <div class="content">
     <h2 class="title sm anim">Montagem 1: fluxograma e código</h2>
     <div class="two" style="grid-template-columns:.85fr 1.15fr;gap:36px">
@@ -3534,7 +3749,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   e:[['i','p1'],['p1','o1'],['o1','d1'],['d1.r','p2.l',[],'Sim'],['d1','d2',[],'Não'],['d2.r','p3.l',[],'Sim'],['d2','o2',[],'Não'],
      ['p2.r','o2.r',['h:850','v:680']],['p3','o2.r',['v:680']],['o2','o1.l',['v:770','h:80','v:250']]]};
 </script>
-<section class="slide" data-theme="Dia 10 · Montagem 1">
+<section class="slide" data-theme="Dia 11 · Montagem 1">
   <div class="content">
     <h2 class="title sm anim">Montagem 1: roteiro de teste</h2>
     <table class="tbl anim" style="margin-bottom:22px">
@@ -3550,7 +3765,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
     <p class="callout blue anim" style="font-size:27px">É a mesma lógica da <b>auto-retenção com desligar dominante</b> dos comandos elétricos, agora feita no programa e não com contatos.</p>
   </div>
 </section>
-<section class="slide" data-theme="Dia 10 · Qualidade">
+<section class="slide" data-theme="Dia 11 · Qualidade">
   <div class="content">
     <h2 class="title sm anim">Ferramentas da qualidade na instalação</h2>
     <div class="cards" style="--c:3">
@@ -3563,7 +3778,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 10 · Qualidade">
+<section class="slide" data-theme="Dia 11 · Qualidade">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Ishikawa: “a lâmpada não acende”</h2>
@@ -3582,7 +3797,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 10 · Melhoria contínua">
+<section class="slide" data-theme="Dia 11 · Melhoria contínua">
   <div class="content">
     <h2 class="title sm anim">Soluções alternativas de componentes e ferramentas</h2>
     <table class="tbl sm anim" style="margin-bottom:22px"><thead><tr><th>Necessidade</th><th>Opção usual</th><th>Alternativa</th><th>Quando usar a alternativa</th></tr></thead><tbody><tr><td>Acionar carga CA</td><td>Relé eletromecânico</td><td>Relé de estado sólido (SSR)</td><td>Muitos acionamentos por minuto; sem ruído</td></tr><tr><td>Acionar motor CC pequeno</td><td>Módulo relé</td><td>Transistor + diodo</td><td>Controle de velocidade por PWM</td></tr><tr><td>Medir distância</td><td>HC-SR04</td><td>Sensor infravermelho ou laser (ToF)</td><td>Alvos pequenos, ambientes com eco</td></tr><tr><td>Mostrar dados</td><td>LCD 16×2 paralelo</td><td>LCD com módulo I2C ou display OLED</td><td>Poucos pinos livres no Arduino</td></tr><tr><td>Ligações provisórias</td><td>Protoboard</td><td>Placa perfurada soldada</td><td>Instalação definitiva, com vibração</td></tr></tbody></table>
@@ -3591,7 +3806,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 10 · Meio ambiente">
+<section class="slide" data-theme="Dia 11 · Meio ambiente">
   <div class="content">
     <h2 class="title sm anim">Descarte de resíduos e normas ambientais pertinentes</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr">
@@ -3606,13 +3821,13 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 10 · Ensaio">
+<section class="slide" data-theme="Dia 11 · Ensaio">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Ensaio da avaliação prática</h2>
     <div class="two">
 <div>
-    <ul class="list sm anim"><li>A avaliação prática parte de uma <b>ordem de serviço</b>, como a do dia 8.</li><li>Hoje: ensaio com a OS do alarme de nível, em dupla, com tempo marcado.</li><li>Etapas: ler a OS → planejar → montar → conferir → gravar → testar → registrar.</li><li>Use o <b>checklist</b> da bancada antes de energizar.</li></ul>
+    <ul class="list sm anim"><li>A avaliação prática parte de uma <b>ordem de serviço</b>, como a do dia 9.</li><li>Hoje: ensaio com a OS do alarme de nível, em dupla, com tempo marcado.</li><li>Etapas: ler a OS → planejar → montar → conferir → gravar → testar → registrar.</li><li>Use o <b>checklist</b> da bancada antes de energizar.</li></ul>
 </div>
 <div>
     <div class="cards" style="--c:1">
@@ -3624,7 +3839,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 10 · Revisão">
+<section class="slide" data-theme="Dia 11 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -3638,7 +3853,7 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   {q:'Para acionar um motor CC pequeno com controle de velocidade por PWM, a melhor alternativa ao relé é:',o:['Transistor com diodo', 'Relé de estado sólido CA', 'LCD 16×2', 'Sensor ultrassônico'],a:0,e:' O transistor chaveia rápido o suficiente para o PWM; o diodo protege contra o pico do motor.'}
 ],opts:{end:'Próximo encontro: avaliação prática (20 pontos).'}};</script>
 
-<section class="slide closing" data-theme="Dia 10 · Encerramento">
+<section class="slide closing" data-theme="Dia 11 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim">Do lado de <b>127 V</b>: só mexer desligado e com o instrutor presente.</li>
@@ -3650,9 +3865,9 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
   </div>
 </section>
 
-<section class="slide daycover" data-day="11" data-date="qua, 17/02" data-title="Avaliação prática e encerramento" data-kind="av" data-badge="Avaliação Prática · 20 pts" data-theme="Dia 11 · Avaliação prática e encerramento">
+<section class="slide daycover" data-day="12" data-date="qua, 17/02" data-title="Avaliação prática e encerramento" data-kind="av" data-badge="Avaliação Prática · 20 pts" data-theme="Dia 12 · Avaliação prática e encerramento">
   <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 11</span><span class="dc-date">quarta-feira, 17/02</span><span class="dc-tag">Avaliação Prática</span></div>
+    <div class="dc-head anim"><span class="dc-num">Dia 12</span><span class="dc-date">quarta-feira, 17/02</span><span class="dc-tag">Avaliação Prática</span></div>
     <h1 class="engrave" aria-label="Avaliação prática e encerramento">
       <span class="ln t1" style="--l:0"><span class="txt">Avaliação prática</span><span class="beam"></span></span>
       <span class="ln t2" style="--l:.8"><span class="txt">e encerramento</span><span class="beam"></span></span>
@@ -3666,8 +3881,8 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
     </ol>
   </div>
 </section>
-<!-- Dia 11 (plano real) -->
-<section class="slide" data-theme="Dia 11 · Avaliação prática">
+<!-- Dia 12 (plano real) -->
+<section class="slide" data-theme="Dia 12 · Avaliação prática">
   <div class="content">
     <h2 class="title sm anim">Avaliação prática · 20 pontos</h2>
     <div class="two">
@@ -3682,14 +3897,14 @@ FC.d6m1={w:880,h:800,label:'Fluxograma da montagem 1',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Avaliação prática">
+<section class="slide" data-theme="Dia 12 · Avaliação prática">
   <div class="content">
     <h2 class="title sm anim">Materiais por bancada</h2>
     <table class="tbl anim" style="margin-bottom:22px"><thead><tr><th>Item</th><th>Qtd.</th></tr></thead><tbody><tr><td>Arduino Uno + cabo USB</td><td>1</td></tr><tr><td>Protoboard e jumpers</td><td>1 kit</td></tr><tr><td>Componentes indicados na OS</td><td>conforme a OS</td></tr><tr><td>Multímetro digital</td><td>1</td></tr><tr><td>Alicates e chave de fenda pequena</td><td>1 de cada</td></tr><tr><td>Recipientes para resíduos</td><td>1 conjunto</td></tr></tbody></table>
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Avaliação prática">
+<section class="slide" data-theme="Dia 12 · Avaliação prática">
   <div class="content">
     <h2 class="title sm anim">As etapas da avaliação</h2>
     <div class="two" style="grid-template-columns:1.1fr .9fr">
@@ -3708,14 +3923,14 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
   n:[['i','term',380,40,'Receber a OS'],['p1','proc',380,150,'Planejar etapas|e tempo',280],['p2','proc',380,280,'Montar|desligado',280],['d1','dec',380,420,'Conferência|e medidas ok?',280],['p3','proc',380,570,'Gravar, testar|e registrar',280],['p4','proc',740,420,'Corrigir',180]],
   e:[['i','p1'],['p1','p2'],['p2','d1'],['d1','p3',[],'Sim'],['d1.r','p4',[],'Não'],['p4','p2.r',['v:280']]]};
 </script>
-<section class="slide" data-theme="Dia 11 · Avaliação prática">
+<section class="slide" data-theme="Dia 12 · Avaliação prática">
   <div class="content">
     <h2 class="title sm anim">Organização do tempo</h2>
     <table class="tbl sm anim" style="margin-bottom:22px"><thead><tr><th>Horário</th><th>Etapa</th></tr></thead><tbody><tr><td>13:30 – 13:50</td><td>Leitura da OS e planejamento</td></tr><tr><td>13:50 – 15:00</td><td>Montagem e conferência</td></tr><tr><td>15:00 – 15:45</td><td>Gravação e testes</td></tr><tr><td>16:00 – 16:45</td><td>Registro, desmontagem e descarte</td></tr><tr><td>16:45 – 17:30</td><td>Devolutiva e encerramento</td></tr></tbody></table>
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Avaliação prática">
+<section class="slide" data-theme="Dia 12 · Avaliação prática">
   <div class="content">
     <h2 class="title sm anim">Antes de energizar</h2>
     <div class="cards" style="--c:3">
@@ -3726,7 +3941,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Encerramento">
+<section class="slide" data-theme="Dia 12 · Encerramento">
   <div class="content">
     <h2 class="title sm anim">O que foi desenvolvido na unidade curricular</h2>
     <div class="cards" style="--c:3">
@@ -3740,7 +3955,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Simulado SAEP">
+<section class="slide" data-theme="Dia 12 · Simulado SAEP">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Simulado SAEP: como se preparar</h2>
@@ -3752,7 +3967,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Simulado SAEP">
+<section class="slide" data-theme="Dia 12 · Simulado SAEP">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Exemplo de questão no estilo SAEP</h2>
@@ -3766,7 +3981,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Encerramento">
+<section class="slide" data-theme="Dia 12 · Encerramento">
   <div class="content">
     <h2 class="title sm anim">Para continuar estudando</h2>
     <div class="cards" style="--c:3">
@@ -3777,7 +3992,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
 
   </div>
 </section>
-<section class="slide" data-theme="Dia 11 · Revisão">
+<section class="slide" data-theme="Dia 12 · Revisão">
   <div class="content">
     <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
     <h2 class="title sm anim">Revisão do dia</h2>
@@ -3789,7 +4004,7 @@ FC.m11av={w:860,h:700,label:'Etapas da avaliação prática',
   {q:'O multímetro mostra 2,5 V no pino de PWM com analogWrite(9, 128). Isso significa que:',o:['O pino está queimado', 'O multímetro mede a média do sinal', 'O PWM não funciona', 'O pino gera 2,5 V contínuos'],a:1,e:' O pino alterna entre 0 e 5 V; o multímetro mostra a média.'},
   {q:'Qual destes é um EPC?',o:['Óculos de proteção', 'Disjuntor DR no quadro da bancada', 'Pulseira antiestática', 'Calçado fechado'],a:1,e:' Protege todos que usam a bancada.'}
 ],opts:{end:'Fim da unidade curricular. Bom simulado SAEP!'}};</script>
-<section class="slide closing" data-theme="Dia 11 · Encerramento">
+<section class="slide closing" data-theme="Dia 12 · Encerramento">
   <div class="content">
     <ul class="sum">
       <li class="anim">Do <b>algoritmo</b> à <b>bancada</b>: planejar, simular, montar, testar e registrar.</li>

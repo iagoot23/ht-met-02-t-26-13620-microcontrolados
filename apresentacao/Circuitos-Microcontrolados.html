@@ -628,19 +628,19 @@ html.shot *,html.shot *::before,html.shot *::after{animation-duration:0s!importa
   </div>
 </section>
 
-<section class="slide daycover" data-day="1" data-date="qui, 03/12" data-title="Microcontroladores e o primeiro programa" data-kind="" data-theme="Dia 1 · Microcontroladores e o primeiro programa">
+<section class="slide daycover" data-day="1" data-date="qui, 03/12" data-title="Microcontroladores, algoritmos e fluxogramas" data-kind="" data-theme="Dia 1 · Microcontroladores, algoritmos e fluxogramas">
   <div class="content">
     <div class="dc-head anim"><span class="dc-num">Dia 1</span><span class="dc-date">quinta-feira, 03/12</span></div>
-    <h1 class="engrave" aria-label="Microcontroladores e o primeiro programa">
-      <span class="ln t1" style="--l:0"><span class="txt">Microcontroladores e</span><span class="beam"></span></span>
-      <span class="ln t2" style="--l:.8"><span class="txt">o primeiro programa</span><span class="beam"></span></span>
+    <h1 class="engrave" aria-label="Microcontroladores, algoritmos e fluxogramas">
+      <span class="ln t1" style="--l:0"><span class="txt">Microcontroladores,</span><span class="beam"></span></span>
+      <span class="ln t2" style="--l:.8"><span class="txt">algoritmos e fluxogramas</span><span class="beam"></span></span>
     </h1>
     <ol class="agenda anim">
       <li><b>13:30 · Aula 1</b>Apresentação da UC, critérios de avaliação e calendário</li>
       <li><b>14:15 · Aula 2</b>Microcontroladores na indústria e arquitetura de microcontroladores (CPU, memórias, periféricos, ATmega328P)</li>
       <li><b>15:00 · Aula 3</b>Normas de segurança no laboratório: EPI e EPC, riscos inerentes às atividades de instalação e acidentes de trabalho</li>
       <li><b>16:00 · Aula 4</b>Algoritmos e fluxogramas: símbolos, leitura e construção</li>
-      <li><b>16:45 · Aula 5</b>Prática: pisca-pisca com LED e resistor (saída digital)</li>
+      <li><b>16:45 · Aula 5</b>Pseudocódigo e exercícios de fluxograma</li>
     </ol>
   </div>
 </section>
@@ -847,6 +847,25 @@ html.shot *,html.shot *::before,html.shot *::after{animation-duration:0s!importa
   </div>
 </section>
 
+<section class="slide" data-theme="Dia 1 · Arduino">
+  <div class="content">
+    <h2 class="title sm anim">Arduino × microcontrolador</h2>
+    <div class="two wr">
+      <div class="fig anim"><div class="w" data-w="wiring" data-d="d1uno"></div></div>
+      <div>
+        <div class="box anim" style="margin-bottom:20px"><h3>Microcontrolador</h3><p>É o <b>chip</b>: o ATmega328P. Sozinho, precisa de fonte, cristal, gravador e conectores.</p></div>
+        <div class="box anim" style="border-color:var(--orange);margin-bottom:20px"><h3 style="color:var(--orange-d)">Arduino</h3><p>É a <b>plataforma</b>: a placa com o chip, regulador de tensão, cristal, USB e conectores, mais a <b>IDE</b> e as <b>bibliotecas</b>. Hardware e software abertos.</p></div>
+        <p class="note anim">Um projeto testado no Arduino pode virar uma placa própria só com o ATmega328P, mais barata e menor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+WR.d1uno={w:820,h:560,label:'Placa Arduino Uno com as partes identificadas',
+  p:[['uno','U',130,70]],
+  t:[[86,124,'USB','lbl','end'],[100,404,'fonte','lbl','end'],[100,426,'7–12 V','sm','end'],[445,40,'pinos digitais (D0 a D13)','lbl'],[530,545,'alimentação e analógicos (A0 a A5)','lbl'],[545,370,'microcontrolador','lbl']]};
+</script>
+
 <section class="slide" data-theme="Dia 1 · Algoritmos">
   <div class="content">
     <h2 class="title sm anim">Algoritmo: a receita antes do programa</h2>
@@ -892,6 +911,71 @@ FC.d1luz={w:780,h:640,label:'Fluxograma: acender a lâmpada no escuro',
      ['p1','proc',330,440,'Acender a lâmpada',260],['p2','proc',630,440,'Apagar|a lâmpada',220]],
   e:[['i','o1'],['o1','d1'],['d1','p1',[],'Sim'],['d1.r','p2',[],'Não'],['p1','o1.l',['v:540','h:40','v:150']],['p2','o1.l',['v:540','h:40','v:150']]]};
 </script>
+<section class="slide" data-theme="Dia 1 · Fluxograma">
+  <div class="content">
+    <h2 class="title sm anim">Fluxograma: o algoritmo desenhado</h2>
+    <div class="two wr">
+      <div class="fig anim"><div class="w" data-w="flow" data-f="d1simb"></div></div>
+      <div>
+        <ul class="list sm anim">
+          <li><b>Terminal</b> (oval): início e fim.</li>
+          <li><b>Processo</b> (retângulo): uma ação ou um cálculo.</li>
+          <li><b>Entrada/saída</b> (paralelogramo): ler um botão, um sensor, o serial; mostrar uma mensagem.</li>
+          <li><b>Decisão</b> (losango): uma pergunta com resposta <b>sim</b> ou <b>não</b>. Vira um <code>if</code>.</li>
+          <li><b>Setas</b>: mostram a ordem. Uma seta que volta para cima é uma <b>repetição</b>.</li>
+        </ul>
+        <p class="callout blue anim" style="font-size:27px">Toda prática desta UC começa pelo fluxograma: se o desenho está certo, o código sai quase sozinho.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+FC.d1simb={w:760,h:760,label:'Exemplo de fluxograma com decisão',
+  n:[['i','term',300,46,'Início'],['p1','proc',300,150,'Configurar pinos'],['o1','io',300,270,'Ler o botão'],
+     ['d1','dec',300,410,'Botão|apertado?'],['p2','proc',300,560,'Ligar o LED'],['p3','proc',640,560,'Desligar|o LED',220]],
+  e:[['i','p1'],['p1','o1'],['o1','d1'],['d1','p2',[],'Sim'],['d1.r','p3',[],'Não'],
+     ['p2','o1.l',['v:660','h:60','v:270']],['p3','o1.l',['v:660','h:60','v:270']]],
+  t:[]};
+</script>
+<section class="slide" data-theme="Dia 1 · Pseudocódigo">
+  <div class="content">
+    <h2 class="title sm anim">Pseudocódigo: português estruturado</h2>
+    <p class="anim" style="margin-top:0">Texto com <b>palavras-chave fixas</b> e recuo nos blocos. Não roda em nenhuma máquina, mas cada linha vira uma instrução do programa.</p>
+    <table class="tbl sm anim">
+      <thead><tr><th>Estrutura</th><th>Pseudocódigo</th><th>Símbolo no fluxograma</th></tr></thead>
+      <tbody>
+        <tr><td>Início e fim</td><td><code>início</code> … <code>fim</code></td><td>Terminal (oval)</td></tr>
+        <tr><td>Entrada e saída</td><td><code>leia sensor</code> · <code>escreva "Tanque cheio"</code></td><td>Entrada/saída (paralelogramo)</td></tr>
+        <tr><td>Atribuição</td><td><code>contador ← contador + 1</code></td><td>Processo (retângulo)</td></tr>
+        <tr><td>Sequência</td><td>uma linha depois da outra, de cima para baixo</td><td>Setas em fila</td></tr>
+        <tr><td>Decisão</td><td><code>se</code> condição <code>então</code> … <code>senão</code> … <code>fimse</code></td><td>Decisão (losango)</td></tr>
+        <tr><td>Repetição</td><td><code>enquanto</code> condição <code>faça</code> … <code>fimenquanto</code></td><td>Seta que volta para cima</td></tr>
+      </tbody>
+    </table>
+    <p class="note anim">O que fica dentro de um bloco é escrito com recuo: assim se enxerga o que é repetido e o que depende da decisão.</p>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 1 · Exemplo">
+  <div class="content">
+    <h2 class="title sm anim">Exemplo: encher o tanque de uma máquina</h2>
+    <div class="two" style="grid-template-columns:.9fr 1.1fr;gap:36px">
+      <div>
+        <div class="card anim" style="margin-bottom:18px"><h3>Problema</h3><p>Uma bomba enche o reservatório de fluido de corte. Um sensor indica o nível. A bomba liga até o nível máximo e, então, desliga e avisa o operador.</p></div>
+        <div class="card anim"><h3>Pseudocódigo</h3><p style="font-family:var(--mono);font-size:22px;line-height:1.5;margin:0">início<br>&nbsp;&nbsp;leia nível<br>&nbsp;&nbsp;enquanto nível &lt; máximo faça<br>&nbsp;&nbsp;&nbsp;&nbsp;ligue a bomba<br>&nbsp;&nbsp;&nbsp;&nbsp;leia nível<br>&nbsp;&nbsp;fimenquanto<br>&nbsp;&nbsp;desligue a bomba<br>&nbsp;&nbsp;escreva "Tanque cheio"<br>fim</p></div>
+      </div>
+      <div class="fig anim"><div class="w" data-w="flow" data-f="d1tanque"></div></div>
+    </div>
+  </div>
+</section>
+<script>
+FC.d1tanque={w:860,h:740,label:'Fluxograma: encher o tanque até o nível máximo',
+  n:[['i','term',300,40,'Início'],['o1','io',300,150,'Ler o nível'],['d1','dec',300,290,'Nível abaixo|do máximo?',270],
+     ['p1','proc',300,450,'Ligar a bomba',240],['p2','proc',650,450,'Desligar|a bomba',220],
+     ['o2','io',650,570,'Mostrar|“Tanque cheio”',240],['f','term',650,685,'Fim']],
+  e:[['i','o1'],['o1','d1'],['d1','p1',[],'Sim'],['d1.r','p2',[],'Não'],['p1','o1.l',['v:560','h:50','v:150']],['p2','o2'],['o2','f']]};
+</script>
+
 <section class="slide" data-theme="Dia 1 · Programação">
   <div class="content">
     <h2 class="title sm anim">Programação: do código ao chip</h2>
@@ -916,7 +1000,66 @@ FC.d1luz={w:780,h:640,label:'Fluxograma: acender a lâmpada no escuro',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 1 · Programação">
+
+<section class="slide" data-theme="Dia 1 · Exercícios">
+  <div class="content">
+    <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
+    <h2 class="title sm anim">Exercícios: pseudocódigo e fluxograma</h2>
+    <div class="cards" style="--c:2">
+      <div class="card anim"><h3>1 · Alarme de porta</h3><p>Se o alarme estiver ativado e a porta abrir, a sirene toca. Caso contrário, a sirene fica desligada. Repetir sempre.</p></div>
+      <div class="card anim"><h3>2 · Ventilação do painel</h3><p>Ler a temperatura do painel elétrico: acima de 35 °C, ligar o ventilador; senão, desligar. Repetir sempre.</p></div>
+      <div class="card anim"><h3>3 · Esteira com sensor</h3><p>A esteira anda até o sensor detectar a peça. Então, para, espera 5 s para a retirada da peça e volta a andar.</p></div>
+      <div class="card anim"><h3>4 · Lote de peças</h3><p>Contar as peças que passam pelo sensor. Ao chegar a 10, acionar a embaladora e zerar a contagem.</p></div>
+    </div>
+    <p class="callout anim">Em dupla, no caderno: o <b>pseudocódigo</b> e o <b>fluxograma</b> de cada problema. Cada fluxograma é conferido antes do fim da aula.</p>
+  </div>
+</section>
+
+<section class="slide" data-theme="Dia 1 · Revisão">
+  <div class="content">
+    <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
+    <h2 class="title sm anim">Revisão do dia</h2>
+    <div class="quiz anim" data-q="d1"></div>
+  </div>
+</section>
+<script>QZ.d1={qs:[
+  {q:'Onde fica guardado o programa de um microcontrolador, mesmo sem energia?',o:['SRAM','Flash','Registradores','Conversor A/D'],a:1,e:' A Flash não perde o conteúdo ao desligar. A SRAM guarda as variáveis e apaga.'},
+  {q:'Qual família tem Wi-Fi e Bluetooth no próprio chip e é usada em Internet das Coisas?',o:['AVR','PIC','ESP32','8051'],a:2,e:' O ESP32 é um microcontrolador de 32 bits com comunicação sem fio integrada.'},
+  {q:'Qual é a forma correta de alterar as ligações de um circuito na bancada?',o:['Com a placa ligada, para ver o efeito','Com o circuito desligado','Com o ferro de solda ligado ao lado','Só depois de gravar o programa'],a:1,e:' Montar e alterar o circuito sempre desligado evita curtos, choques e danos à placa.'},
+  {q:'Qual é o exemplo de EPC?',o:['Óculos de proteção','Pulseira antiestática','Exaustor de fumos de solda','Calçado fechado'],a:2,e:' O exaustor protege todos que estão no ambiente; os outros itens são EPI.'},
+  {q:'No pseudocódigo, o trecho entre "enquanto nível < máximo faça" e "fimenquanto":',o:['Executa uma única vez','Repete enquanto a condição for verdadeira','Nunca executa','Executa só depois que o nível passa do máximo'],a:1,e:' É uma repetição: no fluxograma, a seta que volta para a leitura do nível.'}
+],opts:{end:'Próximo encontro: o primeiro programa no Tinkercad.'}};</script>
+
+<section class="slide closing" data-theme="Dia 1 · Encerramento">
+  <div class="content">
+    <ul class="sum">
+      <li class="anim"><b>Microcontrolador</b> = CPU + memórias + periféricos num só chip, escolhido conforme a tarefa.</li>
+      <li class="anim"><b>Segurança</b> primeiro: circuito desligado para montar, EPC e EPI na bancada.</li>
+      <li class="anim"><b>Algoritmo</b> antes do código: o pseudocódigo descreve em texto e o fluxograma desenha os caminhos.</li>
+    </ul>
+    <h1 class="engrave" aria-label="Próximo: o primeiro programa"><span class="ln t1" style="--l:.6"><span class="txt">Próximo: o primeiro programa</span><span class="beam"></span></span></h1>
+    <p class="after anim">10/12 · Lab. de Informática: estrutura do programa Arduino, pisca-pisca no Tinkercad, tipos de dados e expressões.</p>
+  </div>
+</section>
+
+<section class="slide daycover" data-day="2" data-date="qui, 10/12" data-title="Primeiro programa, tipos e expressões" data-kind="" data-badge="Formulário I · 10 pts" data-theme="Dia 2 · Primeiro programa, tipos e expressões">
+  <div class="content">
+    <div class="dc-head anim"><span class="dc-num">Dia 2</span><span class="dc-date">quinta-feira, 10/12</span><span class="dc-tag">Formulário I</span></div>
+    <h1 class="engrave" aria-label="Primeiro programa, tipos e expressões">
+      <span class="ln t1" style="--l:0"><span class="txt">Primeiro programa,</span><span class="beam"></span></span>
+      <span class="ln t2" style="--l:.8"><span class="txt">tipos e expressões</span><span class="beam"></span></span>
+    </h1>
+    <ol class="agenda anim">
+      <li><b>13:30 · Aula 1</b>Estrutura de um programa Arduino (setup e loop) e prática: pisca-pisca no Tinkercad</li>
+      <li><b>14:15 · Aula 2</b>Tipos de dados (int, long, float, bool, char, byte) e suas faixas</li>
+      <li><b>15:00 · Aula 3</b>Expressões aritméticas, relacionais, lógicas, binárias e modeladores (cast)</li>
+      <li><b>16:00 · Aula 4</b>Prática: contador binário com LEDs e leitura do esquema do circuito simulado</li>
+      <li><b>16:45 · Aula 5</b>Exercícios de expressões; orientação do Formulário I (dever no Classroom)</li>
+    </ol>
+  </div>
+</section>
+<!-- Dia 2 (plano real) -->
+<section class="slide" data-theme="Dia 2 · Programação">
   <div class="content">
     <h2 class="title sm anim">A estrutura de um programa Arduino</h2>
     <div class="two" style="grid-template-columns:1fr 1fr;gap:40px">
@@ -943,25 +1086,7 @@ void loop() {
   </div>
 </section>
 
-<section class="slide" data-theme="Dia 1 · Arduino">
-  <div class="content">
-    <h2 class="title sm anim">Arduino × microcontrolador</h2>
-    <div class="two wr">
-      <div class="fig anim"><div class="w" data-w="wiring" data-d="d1uno"></div></div>
-      <div>
-        <div class="box anim" style="margin-bottom:20px"><h3>Microcontrolador</h3><p>É o <b>chip</b>: o ATmega328P. Sozinho, precisa de fonte, cristal, gravador e conectores.</p></div>
-        <div class="box anim" style="border-color:var(--orange);margin-bottom:20px"><h3 style="color:var(--orange-d)">Arduino</h3><p>É a <b>plataforma</b>: a placa com o chip, regulador de tensão, cristal, USB e conectores, mais a <b>IDE</b> e as <b>bibliotecas</b>. Hardware e software abertos.</p></div>
-        <p class="note anim">Um projeto testado no Arduino pode virar uma placa própria só com o ATmega328P, mais barata e menor.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-WR.d1uno={w:820,h:560,label:'Placa Arduino Uno com as partes identificadas',
-  p:[['uno','U',130,70]],
-  t:[[86,124,'USB','lbl','end'],[100,404,'fonte','lbl','end'],[100,426,'7–12 V','sm','end'],[445,40,'pinos digitais (D0 a D13)','lbl'],[530,545,'alimentação e analógicos (A0 a A5)','lbl'],[545,370,'microcontrolador','lbl']]};
-</script>
-<section class="slide" data-theme="Dia 1 · Tinkercad" data-tool="tinkercad">
+<section class="slide" data-theme="Dia 2 · Tinkercad" data-tool="tinkercad">
   <div class="content">
     <h2 class="title sm anim">Tinkercad Circuits: primeiros passos</h2>
     <div class="two">
@@ -981,12 +1106,12 @@ WR.d1uno={w:820,h:560,label:'Placa Arduino Uno com as partes identificadas',
     </div>
   </div>
 </section>
-<section class="slide" data-theme="Dia 1 · Prática">
+<section class="slide" data-theme="Dia 2 · Prática">
   <div class="content">
     <h2 class="title sm anim">Prática: pisca-pisca no Tinkercad</h2>
     <div class="two wl" style="grid-template-columns:1fr 1fr;gap:40px">
       <div>
-        <div class="fig anim"><div class="w" data-w="wiring" data-d="d1blink"></div></div>
+        <div class="fig anim"><div class="w" data-w="wiring" data-d="d2blink"></div></div>
         <p class="note anim">Pino 13 → resistor de 220 Ω → anodo do LED; catodo → GND.</p>
       </div>
       <div>
@@ -1002,73 +1127,18 @@ WR.d1uno={w:820,h:560,label:'Placa Arduino Uno com as partes identificadas',
           <li><b>Código › Blocos</b>: monte a sequência acima.</li>
           <li><b>Iniciar simulação</b>: o LED pisca a cada 1 s.</li>
           <li>Troque para <b>Blocos + Texto</b> e compare com o programa do slide anterior.</li>
+          <li><b>Desafio:</b> 0,2 s aceso e 1,8 s apagado, como a luz de um equipamento em espera.</li>
         </ol>
       </div>
     </div>
   </div>
 </section>
 <script>
-WR.d1blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino Uno',
+WR.d2blink={w:620,h:760,label:'LED com resistor de 220 Ω no pino 13 do Arduino Uno',
   p:[['uno','U',40,300],['led','LD',420,80,{l:'LED'}],['res','R',410,160,{v:1,l:'220 Ω'}]],
   f:[['o','U.13','v:280','h:410','R.b'],['o','LD.a','R.a'],['k','LD.k','h:470','v:30','h:217','U.GND']]};
 </script>
 
-<section class="slide" data-theme="Dia 1 · Desafios">
-  <div class="content">
-    <h2 class="title anim">Desafios para terminar a aula</h2>
-    <div class="cards" style="--c:3">
-      <div class="card anim"><h3>1 · Ritmo</h3><p>Faça o LED ficar 0,2 s aceso e 1,8 s apagado, como a luz de um equipamento em espera.</p></div>
-      <div class="card anim"><h3>2 · Dois LEDs</h3><p>Acrescente um LED no pino 12: os dois devem piscar alternados, como um sinalizador.</p></div>
-      <div class="card anim"><h3>3 · Botão</h3><p>Ligue um botão no pino 2 com resistor de 10 kΩ ao GND: o LED só pisca com o botão apertado.</p></div>
-    </div>
-    <p class="callout anim">Desenhe o <b>fluxograma</b> de cada desafio antes de mexer nos blocos. Salve o circuito com o nome <b>Dia1_PiscaPisca_SeuNome</b>.</p>
-  </div>
-</section>
-
-<section class="slide" data-theme="Dia 1 · Revisão">
-  <div class="content">
-    <div class="chip anim"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v3"/><path d="M17 12a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4.5 15a2 2 0 0 1 3.3-2.2L9 14"/></svg>Interação</div>
-    <h2 class="title sm anim">Revisão do dia</h2>
-    <div class="quiz anim" data-q="d1"></div>
-  </div>
-</section>
-<script>QZ.d1={qs:[
-  {q:'Onde fica guardado o programa de um microcontrolador, mesmo sem energia?',o:['SRAM','Flash','Registradores','Conversor A/D'],a:1,e:' A Flash não perde o conteúdo ao desligar. A SRAM guarda as variáveis e apaga.'},
-  {q:'Qual família tem Wi-Fi e Bluetooth no próprio chip e é usada em Internet das Coisas?',o:['AVR','PIC','ESP32','8051'],a:2,e:' O ESP32 é um microcontrolador de 32 bits com comunicação sem fio integrada.'},
-  {q:'Qual é a forma correta de alterar as ligações de um circuito na bancada?',o:['Com a placa ligada, para ver o efeito','Com o circuito desligado','Com o ferro de solda ligado ao lado','Só depois de gravar o programa'],a:1,e:' Montar e alterar o circuito sempre desligado evita curtos, choques e danos à placa.'},
-  {q:'Qual é o exemplo de EPC?',o:['Óculos de proteção','Pulseira antiestática','Exaustor de fumos de solda','Calçado fechado'],a:2,e:' O exaustor protege todos que estão no ambiente; os outros itens são EPI.'},
-  {q:'No programa Arduino, a função loop():',o:['Roda uma vez ao ligar','Roda sem parar','Só roda quando há erro','Configura os pinos'],a:1,e:' setup() roda uma vez; loop() repete enquanto a placa estiver ligada.'}
-],opts:{end:'Próximo encontro: tipos de dados e expressões.'}};</script>
-
-<section class="slide closing" data-theme="Dia 1 · Encerramento">
-  <div class="content">
-    <ul class="sum">
-      <li class="anim"><b>Microcontrolador</b> = CPU + memórias + periféricos num só chip, escolhido conforme a tarefa.</li>
-      <li class="anim"><b>Segurança</b> primeiro: circuito desligado para montar, EPC e EPI na bancada.</li>
-      <li class="anim"><b>Algoritmo</b> e fluxograma antes do código; setup() uma vez, loop() para sempre.</li>
-    </ul>
-    <h1 class="engrave" aria-label="Próximo: tipos de dados"><span class="ln t1" style="--l:.6"><span class="txt">Próximo: tipos de dados</span><span class="beam"></span></span></h1>
-    <p class="after anim">10/12 · Tipos de dados e expressões aritméticas, relacionais, lógicas e binárias no Tinkercad.</p>
-  </div>
-</section>
-
-<section class="slide daycover" data-day="2" data-date="qui, 10/12" data-title="Tipos de dados e expressões" data-kind="" data-badge="Formulário I · 10 pts" data-theme="Dia 2 · Tipos de dados e expressões">
-  <div class="content">
-    <div class="dc-head anim"><span class="dc-num">Dia 2</span><span class="dc-date">quinta-feira, 10/12</span><span class="dc-tag">Formulário I</span></div>
-    <h1 class="engrave" aria-label="Tipos de dados e expressões">
-      <span class="ln t1" style="--l:0"><span class="txt">Tipos de dados</span><span class="beam"></span></span>
-      <span class="ln t2" style="--l:.8"><span class="txt">e expressões</span><span class="beam"></span></span>
-    </h1>
-    <ol class="agenda anim">
-      <li><b>13:30 · Aula 1</b>Tipos de dados (int, long, float, bool, char, byte) e suas faixas</li>
-      <li><b>14:15 · Aula 2</b>Expressões aritméticas, relacionais, lógicas, binárias e modeladores (cast)</li>
-      <li><b>15:00 · Aula 3</b>Prática: operações bit a bit e contador binário com LEDs</li>
-      <li><b>16:00 · Aula 4</b>Diagramas elétricos e eletrônicos: leitura do esquema do circuito simulado</li>
-      <li><b>16:45 · Aula 5</b>Exercícios de expressões; orientação do Formulário I (dever no Classroom)</li>
-    </ol>
-  </div>
-</section>
-<!-- Dia 2 (plano real) -->
 <section class="slide" data-theme="Dia 2 · Variáveis e constantes">
   <div class="content">
     <h2 class="title sm anim">Variáveis e constantes</h2>
@@ -1442,13 +1512,14 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   {q:'Qual tipo guarda o valor 40000 sem estourar no Arduino Uno?',o:['int', 'byte', 'long', 'char'],a:2,e:' O int vai até 32767; o long guarda valores muito maiores.'},
   {q:'Qual é o resultado de 7 / 2 com variáveis int?',o:['3,5', '3', '4', 'Erro'],a:1,e:' Divisão entre inteiros descarta a parte fracionária.'},
   {q:'A expressão (temp > 30 && porta == 1) é verdadeira quando:',o:['Só a temperatura passa de 30', 'As duas condições são verdadeiras', 'Qualquer uma é verdadeira', 'Nunca'],a:1,e:' O && exige as duas condições.'},
+  {q:'No programa Arduino, a função loop():',o:['Roda uma vez ao ligar','Roda sem parar','Só roda quando há erro','Configura os pinos'],a:1,e:' setup() roda uma vez; loop() repete enquanto a placa estiver ligada.'},
   {q:'No esquema elétrico, o símbolo ⏚ representa:',o:['5 V', 'GND', 'Um LED', 'Um resistor'],a:1,e:' É o terra (0 V), comum a todo o circuito.'}
 ],opts:{end:'Formulário I: dever no Classroom até 17/12, 23:59.'}};</script>
 
 <section class="slide closing" data-theme="Dia 2 · Encerramento">
   <div class="content">
     <ul class="sum">
-      <li class="anim"><b>Tipo de dado</b> certo evita estouro e resultado errado.</li>
+      <li class="anim"><b>setup()</b> roda uma vez e <b>loop()</b> para sempre; o <b>tipo de dado</b> certo evita estouro.</li>
       <li class="anim"><b>Expressões</b> aritméticas calculam; relacionais e lógicas decidem; binárias mexem nos bits.</li>
       <li class="anim"><b>Esquema</b> diz como ligar; o diagrama de montagem diz onde.</li>
     </ul>
@@ -1474,32 +1545,6 @@ FC.d2cont={w:720,h:800,label:'Fluxograma do contador binário',
   </div>
 </section>
 <!-- Dia 3 (plano real) -->
-<section class="slide" data-theme="Dia 3 · Fluxograma">
-  <div class="content">
-    <h2 class="title sm anim">Fluxograma: o algoritmo desenhado</h2>
-    <div class="two wr">
-      <div class="fig anim"><div class="w" data-w="flow" data-f="d3simb"></div></div>
-      <div>
-        <ul class="list sm anim">
-          <li><b>Terminal</b> (oval): início e fim.</li>
-          <li><b>Processo</b> (retângulo): uma ação ou um cálculo.</li>
-          <li><b>Entrada/saída</b> (paralelogramo): ler um botão, um sensor, o serial; mostrar uma mensagem.</li>
-          <li><b>Decisão</b> (losango): uma pergunta com resposta <b>sim</b> ou <b>não</b>. Vira um <code>if</code>.</li>
-          <li><b>Setas</b>: mostram a ordem. Uma seta que volta para cima é uma <b>repetição</b>.</li>
-        </ul>
-        <p class="callout blue anim" style="font-size:27px">Toda prática desta UC começa pelo fluxograma: se o desenho está certo, o código sai quase sozinho.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-FC.d3simb={w:760,h:760,label:'Exemplo de fluxograma com decisão',
-  n:[['i','term',300,46,'Início'],['p1','proc',300,150,'Configurar pinos'],['o1','io',300,270,'Ler o botão'],
-     ['d1','dec',300,410,'Botão|apertado?'],['p2','proc',300,560,'Ligar o LED'],['p3','proc',640,560,'Desligar|o LED',220]],
-  e:[['i','p1'],['p1','o1'],['o1','d1'],['d1','p2',[],'Sim'],['d1.r','p3',[],'Não'],
-     ['p2','o1.l',['v:660','h:60','v:270']],['p3','o1.l',['v:660','h:60','v:270']]],
-  t:[]};
-</script>
 <section class="slide" data-theme="Dia 3 · Decisão">
   <div class="content">
     <h2 class="title sm anim">Estruturas de decisão: if, else if, else</h2>

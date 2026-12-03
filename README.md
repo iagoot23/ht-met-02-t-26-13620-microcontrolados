@@ -6,8 +6,7 @@
 
 ## Cronograma Presencial
 
-- 02/12: Microcontroladores, algoritmos e fluxogramas
-- 03/12: O primeiro programa no Tinkercad
+- 03/12: Microcontroladores e o primeiro programa
 - 10/12: Tipos de dados e expressões
 - 16/12: Decisão, repetição e entrada de dados
 - 17/12: Revisão e atividade em sala
